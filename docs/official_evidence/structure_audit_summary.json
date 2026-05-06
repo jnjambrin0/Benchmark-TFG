@@ -1,0 +1,556 @@
+{
+  "format_version": 1,
+  "generated_at": "2026-04-10",
+  "context": {
+    "benchmark_id": "ha-gnn-e1-official",
+    "benchmark_split": "e1_hybrid",
+    "dataset_id": "cse-cic-ids2018-improved-cns2022",
+    "dataset_version": "e1-flat-v1",
+    "window_seconds": 30,
+    "stride_seconds": 30,
+    "min_flows": 1,
+    "max_flows": 80000
+  },
+  "splits": {
+    "train": {
+      "format_version": 1,
+      "split": "train",
+      "sidecar_file": "structure_audit.parquet",
+      "sidecar_relpath": "train/structure_audit.parquet",
+      "graph_count": 4442,
+      "flow_nodes_total": 25164479,
+      "host_nodes_total": 5204170,
+      "incidence_edges_total": 50328958,
+      "trivial_graphs": {
+        "count": 0,
+        "share": 0.0
+      },
+      "low_context_graphs": {
+        "count": 0,
+        "share": 0.0
+      },
+      "single_component_graphs": {
+        "count": 7,
+        "share": 0.0015758667266996848
+      },
+      "single_flow_graphs": {
+        "count": 0,
+        "share": 0.0
+      },
+      "graph_weighted_quantiles": {
+        "num_flow_nodes": {
+          "p10": 4014.6000000000004,
+          "p50": 5496.0,
+          "p90": 7419.700000000001
+        },
+        "num_host_nodes": {
+          "p10": 1012.0,
+          "p50": 1164.0,
+          "p90": 1337.0
+        },
+        "num_nodes": {
+          "p10": 5055.0,
+          "p50": 6683.0,
+          "p90": 8715.0
+        },
+        "num_edges": {
+          "p10": 21123.5,
+          "p50": 28669.5,
+          "p90": 38370.2
+        },
+        "incidence_edges": {
+          "p10": 8029.200000000001,
+          "p50": 10992.0,
+          "p90": 14839.400000000001
+        },
+        "num_components": {
+          "p10": 6.0,
+          "p50": 15.0,
+          "p90": 33.0
+        },
+        "largest_component_size": {
+          "p10": 4926.1,
+          "p50": 6506.5,
+          "p90": 8446.7
+        },
+        "largest_component_flow_nodes": {
+          "p10": 3941.1,
+          "p50": 5376.5,
+          "p90": 7160.700000000001
+        },
+        "largest_component_node_share": {
+          "p10": 0.9570817863600389,
+          "p50": 0.9881921232852384,
+          "p90": 0.9965436402481773
+        },
+        "largest_component_flow_share": {
+          "p10": 0.9697239473678597,
+          "p50": 0.9925210478890423,
+          "p90": 0.9981287831876071
+        },
+        "host_flow_density": {
+          "p10": 0.0014958863126402393,
+          "p50": 0.001718213058419244,
+          "p90": 0.001976284584980237
+        },
+        "avg_flow_degree": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "avg_host_degree": {
+          "p10": 7.701380564883437,
+          "p50": 9.351750323439521,
+          "p90": 11.622157760531381
+        },
+        "flow_host_neighbors_mean": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_host_neighbors_median": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_host_neighbors_p90": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_peer_context_mean": {
+          "p10": 544.4137239436969,
+          "p50": 1046.927417069327,
+          "p90": 1752.377763325877
+        },
+        "flow_peer_context_median": {
+          "p10": 109.0,
+          "p50": 247.0,
+          "p90": 2341.0
+        },
+        "flow_peer_context_p90": {
+          "p10": 1450.2,
+          "p50": 2318.0,
+          "p90": 3458.8
+        },
+        "flow_peer_context_max": {
+          "p10": 1497.0,
+          "p50": 2375.0,
+          "p90": 3533.7000000000003
+        }
+      },
+      "flow_weighted_context": {
+        "avg_host_neighbors": 2.0,
+        "avg_peer_flows": 1231.4697042605173,
+        "peer_context_zero_fraction": 0.0010539459211533844,
+        "peer_context_le1_fraction": 0.003616049432217532,
+        "peer_context_le5_fraction": 0.0357419281360842
+      }
+    },
+    "val": {
+      "format_version": 1,
+      "split": "val",
+      "sidecar_file": "structure_audit.parquet",
+      "sidecar_relpath": "val/structure_audit.parquet",
+      "graph_count": 2679,
+      "flow_nodes_total": 5641672,
+      "host_nodes_total": 1223769,
+      "incidence_edges_total": 11283344,
+      "trivial_graphs": {
+        "count": 36,
+        "share": 0.013437849944008958
+      },
+      "low_context_graphs": {
+        "count": 82,
+        "share": 0.03060843598357596
+      },
+      "single_component_graphs": {
+        "count": 790,
+        "share": 0.2948861515490855
+      },
+      "single_flow_graphs": {
+        "count": 34,
+        "share": 0.01269130272489735
+      },
+      "graph_weighted_quantiles": {
+        "num_flow_nodes": {
+          "p10": 8.0,
+          "p50": 98.0,
+          "p90": 5964.600000000002
+        },
+        "num_host_nodes": {
+          "p10": 7.0,
+          "p50": 44.0,
+          "p90": 1189.0
+        },
+        "num_nodes": {
+          "p10": 16.0,
+          "p50": 144.0,
+          "p90": 7160.4000000000015
+        },
+        "num_edges": {
+          "p10": 50.0,
+          "p50": 533.0,
+          "p90": 31022.000000000004
+        },
+        "incidence_edges": {
+          "p10": 16.0,
+          "p50": 196.0,
+          "p90": 11929.200000000004
+        },
+        "num_components": {
+          "p10": 1.0,
+          "p50": 3.0,
+          "p90": 20.0
+        },
+        "largest_component_size": {
+          "p10": 11.0,
+          "p50": 136.0,
+          "p90": 7028.800000000001
+        },
+        "largest_component_flow_nodes": {
+          "p10": 6.0,
+          "p50": 95.0,
+          "p90": 5878.4000000000015
+        },
+        "largest_component_node_share": {
+          "p10": 0.6770706190061029,
+          "p50": 0.9902131018153117,
+          "p90": 1.0
+        },
+        "largest_component_flow_share": {
+          "p10": 0.7116229995273144,
+          "p50": 0.9936781609195402,
+          "p90": 1.0
+        },
+        "host_flow_density": {
+          "p10": 0.001682085786375105,
+          "p50": 0.045454545454545456,
+          "p90": 0.2857142857142857
+        },
+        "avg_flow_degree": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "avg_host_degree": {
+          "p10": 2.0,
+          "p50": 4.823529411764706,
+          "p90": 10.217782861456907
+        },
+        "flow_host_neighbors_mean": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_host_neighbors_median": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_host_neighbors_p90": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_peer_context_mean": {
+          "p10": 4.0,
+          "p50": 30.0,
+          "p90": 1173.0789426265167
+        },
+        "flow_peer_context_median": {
+          "p10": 4.0,
+          "p50": 27.0,
+          "p90": 361.10000000000014
+        },
+        "flow_peer_context_p90": {
+          "p10": 5.0,
+          "p50": 50.0,
+          "p90": 2548.2000000000003
+        },
+        "flow_peer_context_max": {
+          "p10": 5.0,
+          "p50": 52.0,
+          "p90": 2601.800000000001
+        }
+      },
+      "flow_weighted_context": {
+        "avg_host_neighbors": 2.0,
+        "avg_peer_flows": 986.7281110989792,
+        "peer_context_zero_fraction": 0.0010153018466865851,
+        "peer_context_le1_fraction": 0.0034686525554835515,
+        "peer_context_le5_fraction": 0.037069152549102466
+      }
+    },
+    "test": {
+      "format_version": 1,
+      "split": "test",
+      "sidecar_file": "structure_audit.parquet",
+      "sidecar_relpath": "test/structure_audit.parquet",
+      "graph_count": 8644,
+      "flow_nodes_total": 32388937,
+      "host_nodes_total": 6185448,
+      "incidence_edges_total": 64777874,
+      "trivial_graphs": {
+        "count": 874,
+        "share": 0.1011105969458584
+      },
+      "low_context_graphs": {
+        "count": 1345,
+        "share": 0.1555992596020361
+      },
+      "single_component_graphs": {
+        "count": 2298,
+        "share": 0.26584914391485426
+      },
+      "single_flow_graphs": {
+        "count": 865,
+        "share": 0.10006941230911615
+      },
+      "graph_weighted_quantiles": {
+        "num_flow_nodes": {
+          "p10": 1.3000000000000682,
+          "p50": 4400.0,
+          "p90": 6748.4
+        },
+        "num_host_nodes": {
+          "p10": 2.0,
+          "p50": 1038.0,
+          "p90": 1254.0
+        },
+        "num_nodes": {
+          "p10": 3.300000000000068,
+          "p50": 5456.0,
+          "p90": 8000.4
+        },
+        "num_edges": {
+          "p10": 8.500000000000341,
+          "p50": 23059.5,
+          "p90": 34976.899999999994
+        },
+        "incidence_edges": {
+          "p10": 2.6000000000001364,
+          "p50": 8800.0,
+          "p90": 13496.8
+        },
+        "num_components": {
+          "p10": 1.0,
+          "p50": 6.0,
+          "p90": 22.0
+        },
+        "largest_component_size": {
+          "p10": 3.0,
+          "p50": 5349.5,
+          "p90": 7863.0
+        },
+        "largest_component_flow_nodes": {
+          "p10": 1.0,
+          "p50": 4337.5,
+          "p90": 6659.7
+        },
+        "largest_component_node_share": {
+          "p10": 0.88,
+          "p50": 0.9940640436553405,
+          "p90": 1.0
+        },
+        "largest_component_flow_share": {
+          "p10": 0.8944488619067165,
+          "p50": 0.9964598910484045,
+          "p90": 1.0
+        },
+        "host_flow_density": {
+          "p10": 0.001594896331738437,
+          "p50": 0.0019267822736030828,
+          "p90": 1.0
+        },
+        "avg_flow_degree": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "avg_host_degree": {
+          "p10": 1.0,
+          "p50": 8.323144065830105,
+          "p90": 11.02479350227558
+        },
+        "flow_host_neighbors_mean": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_host_neighbors_median": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_host_neighbors_p90": {
+          "p10": 2.0,
+          "p50": 2.0,
+          "p90": 2.0
+        },
+        "flow_peer_context_mean": {
+          "p10": 0.0,
+          "p50": 626.9377515435095,
+          "p90": 1469.6994551032299
+        },
+        "flow_peer_context_median": {
+          "p10": 0.0,
+          "p50": 140.0,
+          "p90": 531.0
+        },
+        "flow_peer_context_p90": {
+          "p10": 0.0,
+          "p50": 1627.0,
+          "p90": 3049.7
+        },
+        "flow_peer_context_max": {
+          "p10": 0.0,
+          "p50": 1669.0,
+          "p90": 3118.7
+        }
+      },
+      "flow_weighted_context": {
+        "avg_host_neighbors": 2.0,
+        "avg_peer_flows": 5200.366794254471,
+        "peer_context_zero_fraction": 0.0007888804748362072,
+        "peer_context_le1_fraction": 0.002752606545870894,
+        "peer_context_le5_fraction": 0.030132387487740026
+      }
+    }
+  },
+  "overall": {
+    "format_version": 1,
+    "split": "overall",
+    "sidecar_file": null,
+    "sidecar_relpath": null,
+    "graph_count": 15765,
+    "flow_nodes_total": 63195088,
+    "host_nodes_total": 12613387,
+    "incidence_edges_total": 126390176,
+    "trivial_graphs": {
+      "count": 910,
+      "share": 0.05772280367903584
+    },
+    "low_context_graphs": {
+      "count": 1427,
+      "share": 0.09051696796701554
+    },
+    "single_component_graphs": {
+      "count": 3095,
+      "share": 0.19632096416111638
+    },
+    "single_flow_graphs": {
+      "count": 899,
+      "share": 0.05702505550269585
+    },
+    "graph_weighted_quantiles": {
+      "num_flow_nodes": {
+        "p10": 3.0,
+        "p50": 4750.0,
+        "p90": 6893.6
+      },
+      "num_host_nodes": {
+        "p10": 4.0,
+        "p50": 1075.0,
+        "p90": 1274.0
+      },
+      "num_nodes": {
+        "p10": 7.0,
+        "p50": 5844.0,
+        "p90": 8145.200000000001
+      },
+      "num_edges": {
+        "p10": 19.0,
+        "p50": 24834.0,
+        "p90": 35711.8
+      },
+      "incidence_edges": {
+        "p10": 6.0,
+        "p50": 9500.0,
+        "p90": 13787.2
+      },
+      "num_components": {
+        "p10": 1.0,
+        "p50": 8.0,
+        "p90": 26.0
+      },
+      "largest_component_size": {
+        "p10": 7.0,
+        "p50": 5717.0,
+        "p90": 7941.0
+      },
+      "largest_component_flow_nodes": {
+        "p10": 3.0,
+        "p50": 4662.0,
+        "p90": 6716.6
+      },
+      "largest_component_node_share": {
+        "p10": 0.8673674683135976,
+        "p50": 0.9916020671834626,
+        "p90": 1.0
+      },
+      "largest_component_flow_share": {
+        "p10": 0.88,
+        "p50": 0.9948226766761584,
+        "p90": 1.0
+      },
+      "host_flow_density": {
+        "p10": 0.0015698587127158557,
+        "p50": 0.0018604651162790699,
+        "p90": 0.5
+      },
+      "avg_flow_degree": {
+        "p10": 2.0,
+        "p50": 2.0,
+        "p90": 2.0
+      },
+      "avg_host_degree": {
+        "p10": 1.75,
+        "p50": 8.62251655629139,
+        "p90": 11.108497522787617
+      },
+      "flow_host_neighbors_mean": {
+        "p10": 2.0,
+        "p50": 2.0,
+        "p90": 2.0
+      },
+      "flow_host_neighbors_median": {
+        "p10": 2.0,
+        "p50": 2.0,
+        "p90": 2.0
+      },
+      "flow_host_neighbors_p90": {
+        "p10": 2.0,
+        "p50": 2.0,
+        "p90": 2.0
+      },
+      "flow_peer_context_mean": {
+        "p10": 2.0,
+        "p50": 743.8919957310566,
+        "p90": 1525.2368739013016
+      },
+      "flow_peer_context_median": {
+        "p10": 2.0,
+        "p50": 160.0,
+        "p90": 982.0
+      },
+      "flow_peer_context_p90": {
+        "p10": 2.0,
+        "p50": 1840.0,
+        "p90": 3109.0
+      },
+      "flow_peer_context_max": {
+        "p10": 2.0,
+        "p50": 1890.0,
+        "p90": 3176.6000000000004
+      }
+    },
+    "flow_weighted_context": {
+      "avg_host_neighbors": 2.0,
+      "avg_peer_flows": 3243.771768210846,
+      "peer_context_zero_fraction": 0.0009146438723212158,
+      "peer_context_le1_fraction": 0.0031603563871926248,
+      "peer_context_le5_fraction": 0.03298539595355892
+    }
+  }
+}

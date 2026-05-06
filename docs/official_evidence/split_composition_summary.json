@@ -1,0 +1,170 @@
+{
+  "benchmark_id": "ha-gnn-e1-official",
+  "dataset_id": "cse-cic-ids2018-improved-cns2022",
+  "dataset_version": "e1-flat-v1",
+  "eval_strategy": "e1_hybrid",
+  "validation_policy": {
+    "name": "canonical_graph_window_holdout",
+    "description": "Validation is assigned with canonical 30-second windows shared between tabular and graph pipelines.",
+    "window_column": "graph_window_start",
+    "window_anchor_policy": "full_day_min_clean_timestamp",
+    "window_seconds": 30,
+    "val_ratio": 0.15,
+    "temporal_invariant": "whole_canonical_window"
+  },
+  "attack_group_mapping": {
+    "0": "Benign",
+    "1": "BruteForce",
+    "2": "DoS",
+    "3": "DDoS",
+    "4": "WebAttack",
+    "5": "Infiltration",
+    "6": "Botnet"
+  },
+  "rows_total": 63195088,
+  "splits": {
+    "train": {
+      "present_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missing_classes": [],
+      "support_by_class": {
+        "0": 24633268,
+        "1": 141766,
+        "2": 31932,
+        "3": 244566,
+        "4": 176,
+        "5": 41221,
+        "6": 71550
+      },
+      "coverage_complete": true,
+      "ceiling_fixed7": 1.0,
+      "num_rows": 25164479,
+      "days": [
+        "Friday-02-03-2018",
+        "Thursday-15-02-2018",
+        "Thursday-22-02-2018",
+        "Tuesday-20-02-2018",
+        "Wednesday-14-02-2018",
+        "Wednesday-28-02-2018"
+      ]
+    },
+    "val": {
+      "present_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missing_classes": [],
+      "support_by_class": {
+        "0": 5513914,
+        "1": 51558,
+        "2": 5699,
+        "3": 45639,
+        "4": 32,
+        "5": 8623,
+        "6": 16207
+      },
+      "coverage_complete": true,
+      "ceiling_fixed7": 1.0,
+      "num_rows": 5641672,
+      "days": [
+        "Friday-02-03-2018",
+        "Thursday-15-02-2018",
+        "Thursday-22-02-2018",
+        "Tuesday-20-02-2018",
+        "Wednesday-14-02-2018",
+        "Wednesday-28-02-2018"
+      ]
+    },
+    "test": {
+      "present_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "missing_classes": [],
+      "support_by_class": {
+        "0": 29206247,
+        "1": 199747,
+        "2": 1803246,
+        "3": 1084194,
+        "4": 230,
+        "5": 39847,
+        "6": 55426
+      },
+      "coverage_complete": true,
+      "ceiling_fixed7": 1.0,
+      "num_rows": 32388937,
+      "days": [
+        "Friday-02-03-2018",
+        "Friday-16-02-2018",
+        "Friday-23-02-2018",
+        "Thursday-01-03-2018",
+        "Wednesday-14-02-2018",
+        "Wednesday-21-02-2018"
+      ]
+    }
+  },
+  "window_audit": {
+    "window_column": "graph_window_start",
+    "window_key_definition": "(day, graph_window_start)",
+    "splits": {
+      "train": {
+        "unique_windows": 4442,
+        "window_key_fingerprint": "ae831d5b260d44e4fc6b17769ca3d6345944b276f8e820f303f0234fb7c60fa6"
+      },
+      "val": {
+        "unique_windows": 2679,
+        "window_key_fingerprint": "eb1dc19aceca3108214adfdc3047f41c8bb4092b4556bf7e2a6be6cf8431151c"
+      },
+      "test": {
+        "unique_windows": 8644,
+        "window_key_fingerprint": "a5345f8ac47419577e1d2df126d0e2c1ac09dc8dc75950ea2fd5c72a21d1ee30"
+      }
+    },
+    "pairwise_overlaps": {
+      "train__val": {
+        "overlap_windows": 0,
+        "overlap_free": true
+      },
+      "train__test": {
+        "overlap_windows": 0,
+        "overlap_free": true
+      },
+      "val__test": {
+        "overlap_windows": 0,
+        "overlap_free": true
+      }
+    },
+    "all_pairwise_overlaps_zero": true
+  },
+  "aggregate": {
+    "all_splits_coverage_complete": true,
+    "splits_with_missing_classes": {},
+    "missing_classes_union": [],
+    "present_classes_union": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}

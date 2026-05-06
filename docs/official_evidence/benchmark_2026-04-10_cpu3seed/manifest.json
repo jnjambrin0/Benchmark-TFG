@@ -1,0 +1,4836 @@
+{
+  "package_id": "benchmark_2026-04-10_cpu3seed",
+  "generated_at": "2026-04-12T14:21:21.621665+00:00",
+  "source_results_dir": "results/official_benchmark_2026-04-10_cpu3seed",
+  "source_git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+  "benchmark": {
+    "benchmark_id": "ha-gnn-e1-official",
+    "split": "e1_hybrid",
+    "primary_metric": "macro_f1",
+    "early_stopping_metric": "val_macro_f1",
+    "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+    "benchmark_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "split_support": {
+      "train": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 24633268,
+          "1": 141766,
+          "2": 31932,
+          "3": 244566,
+          "4": 176,
+          "5": 41221,
+          "6": 71550
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 25164479,
+        "days": [
+          "Friday-02-03-2018",
+          "Thursday-15-02-2018",
+          "Thursday-22-02-2018",
+          "Tuesday-20-02-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-28-02-2018"
+        ]
+      },
+      "val": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 5513914,
+          "1": 51558,
+          "2": 5699,
+          "3": 45639,
+          "4": 32,
+          "5": 8623,
+          "6": 16207
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 5641672,
+        "days": [
+          "Friday-02-03-2018",
+          "Thursday-15-02-2018",
+          "Thursday-22-02-2018",
+          "Tuesday-20-02-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-28-02-2018"
+        ]
+      },
+      "test": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 29206247,
+          "1": 199747,
+          "2": 1803246,
+          "3": 1084194,
+          "4": 230,
+          "5": 39847,
+          "6": 55426
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 32388937,
+        "days": [
+          "Friday-02-03-2018",
+          "Friday-16-02-2018",
+          "Friday-23-02-2018",
+          "Thursday-01-03-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-21-02-2018"
+        ]
+      }
+    },
+    "validation_present_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "validation_missing_classes": [],
+    "validation_ceiling_fixed7": 1.0,
+    "validation_support_by_class": {
+      "0": 5513914,
+      "1": 51558,
+      "2": 5699,
+      "3": 45639,
+      "4": 32,
+      "5": 8623,
+      "6": 16207
+    },
+    "validation_coverage_complete": true
+  },
+  "dataset_signature": {
+    "dataset_id": "cse-cic-ids2018-improved-cns2022",
+    "dataset_version": "e1-flat-v1",
+    "fit_split": "train",
+    "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523"
+  },
+  "requested_seeds": [
+    42,
+    43,
+    44
+  ],
+  "expected_models": [
+    "mlp",
+    "gatv2",
+    "hagnn"
+  ],
+  "device_policy": {
+    "mlp": "cpu",
+    "gatv2": "cpu",
+    "hagnn": "cpu"
+  },
+  "copied_root_artifacts": [
+    "benchmark_summary.json",
+    "benchmark_summary.md"
+  ],
+  "copied_run_artifacts": [
+    "metadata.json",
+    "metrics.json",
+    "val_metrics.json",
+    "test_metrics.json",
+    "f1_per_class.json",
+    "val_f1_per_class.json",
+    "test_f1_per_class.json",
+    "confusion_matrix.npy",
+    "val_confusion_matrix.npy",
+    "test_confusion_matrix.npy"
+  ],
+  "copied_file_count": 92,
+  "models": [
+    {
+      "model": "mlp",
+      "metrics": {
+        "macro_f1": 0.6536432365443949,
+        "macro_f1_std": 0.009527886953192413,
+        "weighted_f1": 0.8722337371287662,
+        "weighted_f1_std": 0.004957870203206042,
+        "balanced_accuracy": 0.6371163979559467,
+        "balanced_accuracy_std": 0.005484091953478405,
+        "accuracy": 0.9106681601395769,
+        "accuracy_std": 0.0021743577303201607
+      },
+      "requested_seeds": [
+        42,
+        43,
+        44
+      ],
+      "valid_seeds": [
+        42,
+        43,
+        44
+      ],
+      "best_seed": 44,
+      "worst_seed": 43,
+      "run_count_requested": 3,
+      "run_count_valid": 3,
+      "runs": [
+        {
+          "seed": 42,
+          "run_dir": "mlp/seed_42",
+          "metadata_path": "mlp/seed_42/metadata.json",
+          "metrics_path": "mlp/seed_42/metrics.json",
+          "f1_per_class_path": "mlp/seed_42/f1_per_class.json",
+          "confusion_matrix_path": "mlp/seed_42/confusion_matrix.npy",
+          "checkpoint_path": "mlp/seed_42/best.pt",
+          "val_metrics_path": "mlp/seed_42/val_metrics.json",
+          "test_metrics_path": "mlp/seed_42/test_metrics.json",
+          "best_epoch": 7,
+          "training_time_s": 3610.8,
+          "metrics": {
+            "accuracy": 0.9111259810718703,
+            "macro_f1": 0.6561688062563612,
+            "weighted_f1": 0.8736204667221337,
+            "balanced_accuracy": 0.6350556238261856,
+            "f1_per_class": {
+              "0": 0.953005368735972,
+              "1": 0.690862678361042,
+              "2": 0.1272661475542981,
+              "3": 0.0,
+              "4": 0.8468085106382979,
+              "5": 0.9779967485324961,
+              "6": 0.9972421899724219
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.6561688062563612,
+            "model": "mlp",
+            "seed": 42,
+            "split": "test",
+            "batch_size": 4096,
+            "training_time_s": 3610.8,
+            "best_epoch": 7,
+            "total_epochs": 19,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8925455506886486,
+            "best_val_metric_value": 0.8925455506886486
+          },
+          "val_metrics": {
+            "accuracy": 0.9990906950988998,
+            "macro_f1": 0.8925455506886486,
+            "weighted_f1": 0.9991658408971922,
+            "balanced_accuracy": 0.9157763024632063,
+            "f1_per_class": {
+              "0": 0.9995353412312323,
+              "1": 0.9994959677419355,
+              "2": 0.7297185998627317,
+              "3": 0.9902317606062282,
+              "4": 0.5423728813559322,
+              "5": 0.9865260019494295,
+              "6": 0.9999383020730503
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.8925455506886486,
+            "model": "mlp",
+            "seed": 42,
+            "split": "val",
+            "batch_size": 4096,
+            "training_time_s": 3610.8,
+            "best_epoch": 7,
+            "total_epochs": 19,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8925455506886486,
+            "best_val_metric_value": 0.8925455506886486
+          },
+          "test_metrics": {
+            "accuracy": 0.9111259810718703,
+            "macro_f1": 0.6561688062563612,
+            "weighted_f1": 0.8736204667221337,
+            "balanced_accuracy": 0.6350556238261856,
+            "f1_per_class": {
+              "0": 0.953005368735972,
+              "1": 0.690862678361042,
+              "2": 0.1272661475542981,
+              "3": 0.0,
+              "4": 0.8468085106382979,
+              "5": 0.9779967485324961,
+              "6": 0.9972421899724219
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.6561688062563612,
+            "model": "mlp",
+            "seed": 42,
+            "split": "test",
+            "batch_size": 4096,
+            "training_time_s": 3610.8,
+            "best_epoch": 7,
+            "total_epochs": 19,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8925455506886486,
+            "best_val_metric_value": 0.8925455506886486
+          },
+          "metadata": {
+            "model": "mlp",
+            "seed": 42,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523"
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "feature_count": 68,
+              "feature_cols": [
+                "Flow Duration",
+                "Total Fwd Packet",
+                "Total Bwd packets",
+                "Total Length of Fwd Packet",
+                "Fwd Packet Length Max",
+                "Fwd Packet Length Min",
+                "Fwd Packet Length Mean",
+                "Fwd Packet Length Std",
+                "Bwd Packet Length Max",
+                "Bwd Packet Length Min",
+                "Bwd Packet Length Mean",
+                "Bwd Packet Length Std",
+                "Flow Bytes/s",
+                "Flow Packets/s",
+                "Flow IAT Mean",
+                "Flow IAT Std",
+                "Flow IAT Max",
+                "Flow IAT Min",
+                "Fwd IAT Total",
+                "Fwd IAT Mean",
+                "Fwd IAT Std",
+                "Fwd IAT Max",
+                "Fwd IAT Min",
+                "Bwd IAT Mean",
+                "Bwd IAT Std",
+                "Bwd IAT Max",
+                "Bwd IAT Min",
+                "Fwd PSH Flags",
+                "Bwd PSH Flags",
+                "Fwd URG Flags",
+                "Fwd RST Flags",
+                "Bwd RST Flags",
+                "Fwd Header Length",
+                "Bwd Header Length",
+                "Packet Length Max",
+                "Packet Length Mean",
+                "Packet Length Std",
+                "Packet Length Variance",
+                "FIN Flag Count",
+                "SYN Flag Count",
+                "RST Flag Count",
+                "PSH Flag Count",
+                "ACK Flag Count",
+                "CWR Flag Count",
+                "ECE Flag Count",
+                "Down/Up Ratio",
+                "Fwd Bytes/Bulk Avg",
+                "Fwd Packet/Bulk Avg",
+                "Fwd Bulk Rate Avg",
+                "Bwd Bytes/Bulk Avg",
+                "Bwd Bulk Rate Avg",
+                "Subflow Fwd Packets",
+                "Subflow Fwd Bytes",
+                "Subflow Bwd Packets",
+                "Subflow Bwd Bytes",
+                "FWD Init Win Bytes",
+                "Bwd Init Win Bytes",
+                "Fwd Act Data Pkts",
+                "Fwd Seg Size Min",
+                "Active Mean",
+                "Active Std",
+                "Active Max",
+                "Active Min",
+                "Idle Std",
+                "Idle Min",
+                "ICMP Code",
+                "ICMP Type",
+                "Total TCP Flow Time"
+              ],
+              "num_rows": {
+                "train": 25164479,
+                "val": 5641672,
+                "test": 32388937
+              }
+            },
+            "paths": {
+              "data_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/mlp/seed_42"
+            },
+            "model_config": {
+              "name": "mlp",
+              "architecture": "resmlp",
+              "input_dim": 68,
+              "output_dim": 7,
+              "hidden_dim": 256,
+              "num_blocks": 4,
+              "dropout": 0.2,
+              "activation": "GELU",
+              "normalization": "LayerNorm",
+              "residual": true,
+              "num_classes": 7
+            },
+            "training_config": {
+              "patience": 12,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/mlp/seed_42",
+              "max_grad_norm": 1.0,
+              "fail_on_nonfinite": true,
+              "device_request": "cpu",
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "batch_size": 4096,
+              "max_epochs": 100,
+              "class_weights": [
+                0.0021317072678357363,
+                0.02809975855052471,
+                0.05920733883976936,
+                0.021393928676843643,
+                0.797502875328064,
+                0.05211098864674568,
+                0.03955339640378952
+              ],
+              "optimizer": {
+                "name": "AdamW",
+                "lr": 0.0003,
+                "final_lr": 0.0003,
+                "weight_decay": 0.0001
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 4,
+                "factor": 0.5
+              }
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.6561688062563612,
+              "weighted_f1": 0.8736204667221337,
+              "balanced_accuracy": 0.6350556238261856,
+              "accuracy": 0.9111259810718703,
+              "best_epoch": 7,
+              "total_epochs": 19
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "run_dir": "mlp/seed_43",
+          "metadata_path": "mlp/seed_43/metadata.json",
+          "metrics_path": "mlp/seed_43/metrics.json",
+          "f1_per_class_path": "mlp/seed_43/f1_per_class.json",
+          "confusion_matrix_path": "mlp/seed_43/confusion_matrix.npy",
+          "checkpoint_path": "mlp/seed_43/best.pt",
+          "val_metrics_path": "mlp/seed_43/val_metrics.json",
+          "test_metrics_path": "mlp/seed_43/test_metrics.json",
+          "best_epoch": 52,
+          "training_time_s": 11989.52,
+          "metrics": {
+            "accuracy": 0.9078058968097656,
+            "macro_f1": 0.6409180318779303,
+            "weighted_f1": 0.8655881919581425,
+            "balanced_accuracy": 0.6316716167356865,
+            "f1_per_class": {
+              "0": 0.9513468505927084,
+              "1": 0.6912314135371337,
+              "2": 0.009672908727003536,
+              "3": 0.0,
+              "4": 0.8524590163934426,
+              "5": 0.9845546829152568,
+              "6": 0.9971613509799667
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.6409180318779303,
+            "model": "mlp",
+            "seed": 43,
+            "split": "test",
+            "batch_size": 4096,
+            "training_time_s": 11989.52,
+            "best_epoch": 52,
+            "total_epochs": 64,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9211131183073649,
+            "best_val_metric_value": 0.9211131183073649
+          },
+          "val_metrics": {
+            "accuracy": 0.9993638410740646,
+            "macro_f1": 0.9211131183073649,
+            "weighted_f1": 0.9993905291483759,
+            "balanced_accuracy": 0.9291251474929885,
+            "f1_per_class": {
+              "0": 0.9996745237132011,
+              "1": 0.9997091501366995,
+              "2": 0.8135281964955238,
+              "3": 0.9897511953249513,
+              "4": 0.6551724137931034,
+              "5": 0.9900488927236123,
+              "6": 0.9999074559644631
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.9211131183073649,
+            "model": "mlp",
+            "seed": 43,
+            "split": "val",
+            "batch_size": 4096,
+            "training_time_s": 11989.52,
+            "best_epoch": 52,
+            "total_epochs": 64,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9211131183073649,
+            "best_val_metric_value": 0.9211131183073649
+          },
+          "test_metrics": {
+            "accuracy": 0.9078058968097656,
+            "macro_f1": 0.6409180318779303,
+            "weighted_f1": 0.8655881919581425,
+            "balanced_accuracy": 0.6316716167356865,
+            "f1_per_class": {
+              "0": 0.9513468505927084,
+              "1": 0.6912314135371337,
+              "2": 0.009672908727003536,
+              "3": 0.0,
+              "4": 0.8524590163934426,
+              "5": 0.9845546829152568,
+              "6": 0.9971613509799667
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.6409180318779303,
+            "model": "mlp",
+            "seed": 43,
+            "split": "test",
+            "batch_size": 4096,
+            "training_time_s": 11989.52,
+            "best_epoch": 52,
+            "total_epochs": 64,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9211131183073649,
+            "best_val_metric_value": 0.9211131183073649
+          },
+          "metadata": {
+            "model": "mlp",
+            "seed": 43,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523"
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "feature_count": 68,
+              "feature_cols": [
+                "Flow Duration",
+                "Total Fwd Packet",
+                "Total Bwd packets",
+                "Total Length of Fwd Packet",
+                "Fwd Packet Length Max",
+                "Fwd Packet Length Min",
+                "Fwd Packet Length Mean",
+                "Fwd Packet Length Std",
+                "Bwd Packet Length Max",
+                "Bwd Packet Length Min",
+                "Bwd Packet Length Mean",
+                "Bwd Packet Length Std",
+                "Flow Bytes/s",
+                "Flow Packets/s",
+                "Flow IAT Mean",
+                "Flow IAT Std",
+                "Flow IAT Max",
+                "Flow IAT Min",
+                "Fwd IAT Total",
+                "Fwd IAT Mean",
+                "Fwd IAT Std",
+                "Fwd IAT Max",
+                "Fwd IAT Min",
+                "Bwd IAT Mean",
+                "Bwd IAT Std",
+                "Bwd IAT Max",
+                "Bwd IAT Min",
+                "Fwd PSH Flags",
+                "Bwd PSH Flags",
+                "Fwd URG Flags",
+                "Fwd RST Flags",
+                "Bwd RST Flags",
+                "Fwd Header Length",
+                "Bwd Header Length",
+                "Packet Length Max",
+                "Packet Length Mean",
+                "Packet Length Std",
+                "Packet Length Variance",
+                "FIN Flag Count",
+                "SYN Flag Count",
+                "RST Flag Count",
+                "PSH Flag Count",
+                "ACK Flag Count",
+                "CWR Flag Count",
+                "ECE Flag Count",
+                "Down/Up Ratio",
+                "Fwd Bytes/Bulk Avg",
+                "Fwd Packet/Bulk Avg",
+                "Fwd Bulk Rate Avg",
+                "Bwd Bytes/Bulk Avg",
+                "Bwd Bulk Rate Avg",
+                "Subflow Fwd Packets",
+                "Subflow Fwd Bytes",
+                "Subflow Bwd Packets",
+                "Subflow Bwd Bytes",
+                "FWD Init Win Bytes",
+                "Bwd Init Win Bytes",
+                "Fwd Act Data Pkts",
+                "Fwd Seg Size Min",
+                "Active Mean",
+                "Active Std",
+                "Active Max",
+                "Active Min",
+                "Idle Std",
+                "Idle Min",
+                "ICMP Code",
+                "ICMP Type",
+                "Total TCP Flow Time"
+              ],
+              "num_rows": {
+                "train": 25164479,
+                "val": 5641672,
+                "test": 32388937
+              }
+            },
+            "paths": {
+              "data_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/mlp/seed_43"
+            },
+            "model_config": {
+              "name": "mlp",
+              "architecture": "resmlp",
+              "input_dim": 68,
+              "output_dim": 7,
+              "hidden_dim": 256,
+              "num_blocks": 4,
+              "dropout": 0.2,
+              "activation": "GELU",
+              "normalization": "LayerNorm",
+              "residual": true,
+              "num_classes": 7
+            },
+            "training_config": {
+              "patience": 12,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/mlp/seed_43",
+              "max_grad_norm": 1.0,
+              "fail_on_nonfinite": true,
+              "device_request": "cpu",
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "batch_size": 4096,
+              "max_epochs": 100,
+              "class_weights": [
+                0.0021317072678357363,
+                0.02809975855052471,
+                0.05920733883976936,
+                0.021393928676843643,
+                0.797502875328064,
+                0.05211098864674568,
+                0.03955339640378952
+              ],
+              "optimizer": {
+                "name": "AdamW",
+                "lr": 0.0003,
+                "final_lr": 0.0003,
+                "weight_decay": 0.0001
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 4,
+                "factor": 0.5
+              }
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.6409180318779303,
+              "weighted_f1": 0.8655881919581425,
+              "balanced_accuracy": 0.6316716167356865,
+              "accuracy": 0.9078058968097656,
+              "best_epoch": 52,
+              "total_epochs": 64
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "run_dir": "mlp/seed_44",
+          "metadata_path": "mlp/seed_44/metadata.json",
+          "metrics_path": "mlp/seed_44/metrics.json",
+          "f1_per_class_path": "mlp/seed_44/f1_per_class.json",
+          "confusion_matrix_path": "mlp/seed_44/confusion_matrix.npy",
+          "checkpoint_path": "mlp/seed_44/best.pt",
+          "val_metrics_path": "mlp/seed_44/val_metrics.json",
+          "test_metrics_path": "mlp/seed_44/test_metrics.json",
+          "best_epoch": 39,
+          "training_time_s": 9578.91,
+          "metrics": {
+            "accuracy": 0.9130726025370947,
+            "macro_f1": 0.6638428714988934,
+            "weighted_f1": 0.8774925527060226,
+            "balanced_accuracy": 0.6446219533059677,
+            "f1_per_class": {
+              "0": 0.9539970519094232,
+              "1": 0.6912314135371337,
+              "2": 0.18076946400532842,
+              "3": 0.0,
+              "4": 0.8483606557377049,
+              "5": 0.9750915207282081,
+              "6": 0.9974499945744565
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.6638428714988934,
+            "model": "mlp",
+            "seed": 44,
+            "split": "test",
+            "batch_size": 4096,
+            "training_time_s": 9578.91,
+            "best_epoch": 39,
+            "total_epochs": 51,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9150926412779742,
+            "best_val_metric_value": 0.9150926412779742
+          },
+          "val_metrics": {
+            "accuracy": 0.9993473565992493,
+            "macro_f1": 0.9150926412779742,
+            "weighted_f1": 0.9993740917570505,
+            "balanced_accuracy": 0.9203891964438393,
+            "f1_per_class": {
+              "0": 0.9996661764360467,
+              "1": 0.9997091501366995,
+              "2": 0.8144124847001224,
+              "3": 0.9897769516728625,
+              "4": 0.6181818181818182,
+              "5": 0.9839327577334325,
+              "6": 0.9999691500848372
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.9150926412779742,
+            "model": "mlp",
+            "seed": 44,
+            "split": "val",
+            "batch_size": 4096,
+            "training_time_s": 9578.91,
+            "best_epoch": 39,
+            "total_epochs": 51,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9150926412779742,
+            "best_val_metric_value": 0.9150926412779742
+          },
+          "test_metrics": {
+            "accuracy": 0.9130726025370947,
+            "macro_f1": 0.6638428714988934,
+            "weighted_f1": 0.8774925527060226,
+            "balanced_accuracy": 0.6446219533059677,
+            "f1_per_class": {
+              "0": 0.9539970519094232,
+              "1": 0.6912314135371337,
+              "2": 0.18076946400532842,
+              "3": 0.0,
+              "4": 0.8483606557377049,
+              "5": 0.9750915207282081,
+              "6": 0.9974499945744565
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.6638428714988934,
+            "model": "mlp",
+            "seed": 44,
+            "split": "test",
+            "batch_size": 4096,
+            "training_time_s": 9578.91,
+            "best_epoch": 39,
+            "total_epochs": 51,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9150926412779742,
+            "best_val_metric_value": 0.9150926412779742
+          },
+          "metadata": {
+            "model": "mlp",
+            "seed": 44,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523"
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "feature_count": 68,
+              "feature_cols": [
+                "Flow Duration",
+                "Total Fwd Packet",
+                "Total Bwd packets",
+                "Total Length of Fwd Packet",
+                "Fwd Packet Length Max",
+                "Fwd Packet Length Min",
+                "Fwd Packet Length Mean",
+                "Fwd Packet Length Std",
+                "Bwd Packet Length Max",
+                "Bwd Packet Length Min",
+                "Bwd Packet Length Mean",
+                "Bwd Packet Length Std",
+                "Flow Bytes/s",
+                "Flow Packets/s",
+                "Flow IAT Mean",
+                "Flow IAT Std",
+                "Flow IAT Max",
+                "Flow IAT Min",
+                "Fwd IAT Total",
+                "Fwd IAT Mean",
+                "Fwd IAT Std",
+                "Fwd IAT Max",
+                "Fwd IAT Min",
+                "Bwd IAT Mean",
+                "Bwd IAT Std",
+                "Bwd IAT Max",
+                "Bwd IAT Min",
+                "Fwd PSH Flags",
+                "Bwd PSH Flags",
+                "Fwd URG Flags",
+                "Fwd RST Flags",
+                "Bwd RST Flags",
+                "Fwd Header Length",
+                "Bwd Header Length",
+                "Packet Length Max",
+                "Packet Length Mean",
+                "Packet Length Std",
+                "Packet Length Variance",
+                "FIN Flag Count",
+                "SYN Flag Count",
+                "RST Flag Count",
+                "PSH Flag Count",
+                "ACK Flag Count",
+                "CWR Flag Count",
+                "ECE Flag Count",
+                "Down/Up Ratio",
+                "Fwd Bytes/Bulk Avg",
+                "Fwd Packet/Bulk Avg",
+                "Fwd Bulk Rate Avg",
+                "Bwd Bytes/Bulk Avg",
+                "Bwd Bulk Rate Avg",
+                "Subflow Fwd Packets",
+                "Subflow Fwd Bytes",
+                "Subflow Bwd Packets",
+                "Subflow Bwd Bytes",
+                "FWD Init Win Bytes",
+                "Bwd Init Win Bytes",
+                "Fwd Act Data Pkts",
+                "Fwd Seg Size Min",
+                "Active Mean",
+                "Active Std",
+                "Active Max",
+                "Active Min",
+                "Idle Std",
+                "Idle Min",
+                "ICMP Code",
+                "ICMP Type",
+                "Total TCP Flow Time"
+              ],
+              "num_rows": {
+                "train": 25164479,
+                "val": 5641672,
+                "test": 32388937
+              }
+            },
+            "paths": {
+              "data_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/mlp/seed_44"
+            },
+            "model_config": {
+              "name": "mlp",
+              "architecture": "resmlp",
+              "input_dim": 68,
+              "output_dim": 7,
+              "hidden_dim": 256,
+              "num_blocks": 4,
+              "dropout": 0.2,
+              "activation": "GELU",
+              "normalization": "LayerNorm",
+              "residual": true,
+              "num_classes": 7
+            },
+            "training_config": {
+              "patience": 12,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/mlp/seed_44",
+              "max_grad_norm": 1.0,
+              "fail_on_nonfinite": true,
+              "device_request": "cpu",
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "batch_size": 4096,
+              "max_epochs": 100,
+              "class_weights": [
+                0.0021317072678357363,
+                0.02809975855052471,
+                0.05920733883976936,
+                0.021393928676843643,
+                0.797502875328064,
+                0.05211098864674568,
+                0.03955339640378952
+              ],
+              "optimizer": {
+                "name": "AdamW",
+                "lr": 0.0003,
+                "final_lr": 0.0003,
+                "weight_decay": 0.0001
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 4,
+                "factor": 0.5
+              }
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.6638428714988934,
+              "weighted_f1": 0.8774925527060226,
+              "balanced_accuracy": 0.6446219533059677,
+              "accuracy": 0.9130726025370947,
+              "best_epoch": 39,
+              "total_epochs": 51
+            }
+          }
+        }
+      ],
+      "benchmark": {
+        "benchmark_id": "ha-gnn-e1-official",
+        "split": "e1_hybrid",
+        "primary_metric": "macro_f1",
+        "early_stopping_metric": "val_macro_f1",
+        "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+        "benchmark_seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "split_support": {
+          "train": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 24633268,
+              "1": 141766,
+              "2": 31932,
+              "3": 244566,
+              "4": 176,
+              "5": 41221,
+              "6": 71550
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 25164479,
+            "days": [
+              "Friday-02-03-2018",
+              "Thursday-15-02-2018",
+              "Thursday-22-02-2018",
+              "Tuesday-20-02-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-28-02-2018"
+            ]
+          },
+          "val": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 5641672,
+            "days": [
+              "Friday-02-03-2018",
+              "Thursday-15-02-2018",
+              "Thursday-22-02-2018",
+              "Tuesday-20-02-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-28-02-2018"
+            ]
+          },
+          "test": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 32388937,
+            "days": [
+              "Friday-02-03-2018",
+              "Friday-16-02-2018",
+              "Friday-23-02-2018",
+              "Thursday-01-03-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-21-02-2018"
+            ]
+          }
+        },
+        "validation_present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "validation_missing_classes": [],
+        "validation_ceiling_fixed7": 1.0,
+        "validation_support_by_class": {
+          "0": 5513914,
+          "1": 51558,
+          "2": 5699,
+          "3": 45639,
+          "4": 32,
+          "5": 8623,
+          "6": 16207
+        },
+        "validation_coverage_complete": true
+      },
+      "dataset_signature": {
+        "dataset_id": "cse-cic-ids2018-improved-cns2022",
+        "dataset_version": "e1-flat-v1",
+        "fit_split": "train",
+        "train_flow_count": 25164479,
+        "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523"
+      },
+      "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+      "rank": 1
+    },
+    {
+      "model": "hagnn",
+      "metrics": {
+        "macro_f1": 0.559026238375044,
+        "macro_f1_std": 0.08213304473320912,
+        "weighted_f1": 0.9535123634639309,
+        "weighted_f1_std": 0.005080379679328141,
+        "balanced_accuracy": 0.7519611868128848,
+        "balanced_accuracy_std": 0.010006830606266379,
+        "accuracy": 0.9623773286127504,
+        "accuracy_std": 0.001001539557646712
+      },
+      "requested_seeds": [
+        42,
+        43,
+        44
+      ],
+      "valid_seeds": [
+        42,
+        43,
+        44
+      ],
+      "best_seed": 43,
+      "worst_seed": 44,
+      "run_count_requested": 3,
+      "run_count_valid": 3,
+      "runs": [
+        {
+          "seed": 42,
+          "run_dir": "hagnn/seed_42",
+          "metadata_path": "hagnn/seed_42/metadata.json",
+          "metrics_path": "hagnn/seed_42/metrics.json",
+          "f1_per_class_path": "hagnn/seed_42/f1_per_class.json",
+          "confusion_matrix_path": "hagnn/seed_42/confusion_matrix.npy",
+          "checkpoint_path": "hagnn/seed_42/best.pt",
+          "val_metrics_path": "hagnn/seed_42/val_metrics.json",
+          "test_metrics_path": "hagnn/seed_42/test_metrics.json",
+          "best_epoch": 10,
+          "training_time_s": 28567.56,
+          "metrics": {
+            "accuracy": 0.9629924563439671,
+            "macro_f1": 0.5665434681779874,
+            "weighted_f1": 0.9533087979202027,
+            "balanced_accuracy": 0.750607518937102,
+            "f1_per_class": {
+              "0": 0.9980406969675879,
+              "1": 0.6911612556805532,
+              "2": 0.8551040566615279,
+              "3": 0.0,
+              "4": 0.30042194092827,
+              "5": 0.9365649238460502,
+              "6": 0.18451140316192288
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.5665434681779874,
+            "model": "hagnn",
+            "seed": 42,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 28567.56,
+            "best_epoch": 10,
+            "total_epochs": 20,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8407180372697308,
+            "best_val_metric_value": 0.8407180372697308
+          },
+          "val_metrics": {
+            "accuracy": 0.9990002963660418,
+            "macro_f1": 0.8407180372697308,
+            "weighted_f1": 0.9990405745701533,
+            "balanced_accuracy": 0.9149057627008776,
+            "f1_per_class": {
+              "0": 0.9995686746592326,
+              "1": 0.9986731620388754,
+              "2": 0.8679367129480142,
+              "3": 0.9895653711809701,
+              "4": 0.1787709497206704,
+              "5": 0.9061402575289986,
+              "6": 0.9443711328113545
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.8407180372697308,
+            "model": "hagnn",
+            "seed": 42,
+            "split": "val",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 28567.56,
+            "best_epoch": 10,
+            "total_epochs": 20,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8407180372697308,
+            "best_val_metric_value": 0.8407180372697308
+          },
+          "test_metrics": {
+            "accuracy": 0.9629924563439671,
+            "macro_f1": 0.5665434681779874,
+            "weighted_f1": 0.9533087979202027,
+            "balanced_accuracy": 0.750607518937102,
+            "f1_per_class": {
+              "0": 0.9980406969675879,
+              "1": 0.6911612556805532,
+              "2": 0.8551040566615279,
+              "3": 0.0,
+              "4": 0.30042194092827,
+              "5": 0.9365649238460502,
+              "6": 0.18451140316192288
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.5665434681779874,
+            "model": "hagnn",
+            "seed": 42,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 28567.56,
+            "best_epoch": 10,
+            "total_epochs": 20,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8407180372697308,
+            "best_val_metric_value": 0.8407180372697308
+          },
+          "metadata": {
+            "model": "hagnn",
+            "seed": 42,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "graph_data": {
+              "window_seconds": 30,
+              "stride_seconds": 30,
+              "min_flows": 1,
+              "max_flows": 80000,
+              "serialized_flow_nodes": 25164479,
+              "unique_flow_ids": 25164479,
+              "retained_flow_ids": 25164479,
+              "flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "edge_attr_dim": 2,
+              "edge_attr_names": [
+                "src_role",
+                "dst_role"
+              ],
+              "edge_semantics": {
+                "src_host_flow": [
+                  1.0,
+                  0.0
+                ],
+                "dst_host_flow": [
+                  0.0,
+                  1.0
+                ],
+                "self_communication": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "edge_attr_storage_dtype": "uint8",
+              "precomputed_self_loops": true,
+              "gatv2_self_loop_edge_attr": [
+                0,
+                0
+              ]
+            },
+            "paths": {
+              "graphs_dir": "/Users/jaime/TFG/HA-GNN/data/graphs",
+              "processed_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/hagnn/seed_42"
+            },
+            "model_config": {
+              "name": "hagnn",
+              "input_dim": 68,
+              "host_feat_dim": 8,
+              "hidden_dim": 288,
+              "num_layers": 2,
+              "num_classes": 7,
+              "classifier_hidden_dim": 128,
+              "dropout": 0.2,
+              "attention_dropout": 0.15,
+              "activation_checkpointing": true,
+              "edge_attr_dim": 2,
+              "tangent_norm": "LayerNorm",
+              "tangent_norm_eps": 1e-05,
+              "tangent_max_norm": 15.0,
+              "residual_mode": "self_loops_plus_tangent_residual",
+              "self_loop_mode": "precomputed_or_add_remaining_self_loops",
+              "trainable_parameters": 231434,
+              "official_resmlp_trainable_parameters": 285191,
+              "trainable_parameter_ratio_vs_official_resmlp": 0.8115052719054949
+            },
+            "training_config": {
+              "patience": 10,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/hagnn/seed_42",
+              "batch_size": 4,
+              "max_graphs_per_batch": 4,
+              "accumulation_steps": 8,
+              "effective_batch_size": 32,
+              "batch_budget_metric": "num_edges",
+              "batch_budget_limit": 100000,
+              "effective_batch_budget": 800000,
+              "mps_memory_telemetry_enabled": false,
+              "mps_memory_telemetry_interval": 100,
+              "max_grad_norm": 5.0,
+              "fail_on_nonfinite": true,
+              "max_epochs": 100,
+              "device_request": "cpu",
+              "mps_per_process_memory_fraction": 0.9,
+              "optimizer": {
+                "name": "Adam",
+                "lr": 0.0005
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 5,
+                "factor": 0.5
+              }
+            },
+            "runtime_diagnostics": {
+              "telemetry_enabled": false,
+              "telemetry_interval": 100,
+              "process_rss_peak_bytes": null,
+              "process_uss_peak_bytes": null,
+              "process_phys_footprint_peak_bytes": null,
+              "process_phys_footprint_peak_observed_bytes": null,
+              "mps_current_allocated_peak_bytes": null,
+              "mps_driver_allocated_peak_bytes": null,
+              "mps_recommended_max_memory_bytes": null,
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "mps_memory_guardrail_applied": false
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.5665434681779874,
+              "weighted_f1": 0.9533087979202027,
+              "balanced_accuracy": 0.750607518937102,
+              "accuracy": 0.9629924563439671,
+              "best_epoch": 10,
+              "total_epochs": 20
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "run_dir": "hagnn/seed_43",
+          "metadata_path": "hagnn/seed_43/metadata.json",
+          "metrics_path": "hagnn/seed_43/metrics.json",
+          "f1_per_class_path": "hagnn/seed_43/f1_per_class.json",
+          "confusion_matrix_path": "hagnn/seed_43/confusion_matrix.npy",
+          "checkpoint_path": "hagnn/seed_43/best.pt",
+          "val_metrics_path": "hagnn/seed_43/val_metrics.json",
+          "test_metrics_path": "hagnn/seed_43/test_metrics.json",
+          "best_epoch": 14,
+          "training_time_s": 32005.62,
+          "metrics": {
+            "accuracy": 0.9631746790578524,
+            "macro_f1": 0.6556487671101552,
+            "weighted_f1": 0.9473944752371607,
+            "balanced_accuracy": 0.7648376385986975,
+            "f1_per_class": {
+              "0": 0.9897443010069674,
+              "1": 0.6908287654421992,
+              "2": 0.8594707683860406,
+              "3": 0.0,
+              "4": 0.15254886929858183,
+              "5": 0.9384499036373838,
+              "6": 0.9584987619999131
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.6556487671101552,
+            "model": "hagnn",
+            "seed": 43,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 32005.62,
+            "best_epoch": 14,
+            "total_epochs": 24,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8401564760380431,
+            "best_val_metric_value": 0.8401564760380431
+          },
+          "val_metrics": {
+            "accuracy": 0.9990853775263787,
+            "macro_f1": 0.8401564760380431,
+            "weighted_f1": 0.9991501793970843,
+            "balanced_accuracy": 0.9619236195066324,
+            "f1_per_class": {
+              "0": 0.9996135813282497,
+              "1": 0.9993409830981548,
+              "2": 0.9531304651976216,
+              "3": 0.9889641306629254,
+              "4": 0.08950086058519793,
+              "5": 0.9218919505315687,
+              "6": 0.9286533608625832
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.8401564760380431,
+            "model": "hagnn",
+            "seed": 43,
+            "split": "val",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 32005.62,
+            "best_epoch": 14,
+            "total_epochs": 24,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8401564760380431,
+            "best_val_metric_value": 0.8401564760380431
+          },
+          "test_metrics": {
+            "accuracy": 0.9631746790578524,
+            "macro_f1": 0.6556487671101552,
+            "weighted_f1": 0.9473944752371607,
+            "balanced_accuracy": 0.7648376385986975,
+            "f1_per_class": {
+              "0": 0.9897443010069674,
+              "1": 0.6908287654421992,
+              "2": 0.8594707683860406,
+              "3": 0.0,
+              "4": 0.15254886929858183,
+              "5": 0.9384499036373838,
+              "6": 0.9584987619999131
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.6556487671101552,
+            "model": "hagnn",
+            "seed": 43,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 32005.62,
+            "best_epoch": 14,
+            "total_epochs": 24,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8401564760380431,
+            "best_val_metric_value": 0.8401564760380431
+          },
+          "metadata": {
+            "model": "hagnn",
+            "seed": 43,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "graph_data": {
+              "window_seconds": 30,
+              "stride_seconds": 30,
+              "min_flows": 1,
+              "max_flows": 80000,
+              "serialized_flow_nodes": 25164479,
+              "unique_flow_ids": 25164479,
+              "retained_flow_ids": 25164479,
+              "flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "edge_attr_dim": 2,
+              "edge_attr_names": [
+                "src_role",
+                "dst_role"
+              ],
+              "edge_semantics": {
+                "src_host_flow": [
+                  1.0,
+                  0.0
+                ],
+                "dst_host_flow": [
+                  0.0,
+                  1.0
+                ],
+                "self_communication": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "edge_attr_storage_dtype": "uint8",
+              "precomputed_self_loops": true,
+              "gatv2_self_loop_edge_attr": [
+                0,
+                0
+              ]
+            },
+            "paths": {
+              "graphs_dir": "/Users/jaime/TFG/HA-GNN/data/graphs",
+              "processed_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/hagnn/seed_43"
+            },
+            "model_config": {
+              "name": "hagnn",
+              "input_dim": 68,
+              "host_feat_dim": 8,
+              "hidden_dim": 288,
+              "num_layers": 2,
+              "num_classes": 7,
+              "classifier_hidden_dim": 128,
+              "dropout": 0.2,
+              "attention_dropout": 0.15,
+              "activation_checkpointing": true,
+              "edge_attr_dim": 2,
+              "tangent_norm": "LayerNorm",
+              "tangent_norm_eps": 1e-05,
+              "tangent_max_norm": 15.0,
+              "residual_mode": "self_loops_plus_tangent_residual",
+              "self_loop_mode": "precomputed_or_add_remaining_self_loops",
+              "trainable_parameters": 231434,
+              "official_resmlp_trainable_parameters": 285191,
+              "trainable_parameter_ratio_vs_official_resmlp": 0.8115052719054949
+            },
+            "training_config": {
+              "patience": 10,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/hagnn/seed_43",
+              "batch_size": 4,
+              "max_graphs_per_batch": 4,
+              "accumulation_steps": 8,
+              "effective_batch_size": 32,
+              "batch_budget_metric": "num_edges",
+              "batch_budget_limit": 100000,
+              "effective_batch_budget": 800000,
+              "mps_memory_telemetry_enabled": false,
+              "mps_memory_telemetry_interval": 100,
+              "max_grad_norm": 5.0,
+              "fail_on_nonfinite": true,
+              "max_epochs": 100,
+              "device_request": "cpu",
+              "mps_per_process_memory_fraction": 0.9,
+              "optimizer": {
+                "name": "Adam",
+                "lr": 0.0005
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 5,
+                "factor": 0.5
+              }
+            },
+            "runtime_diagnostics": {
+              "telemetry_enabled": false,
+              "telemetry_interval": 100,
+              "process_rss_peak_bytes": null,
+              "process_uss_peak_bytes": null,
+              "process_phys_footprint_peak_bytes": null,
+              "process_phys_footprint_peak_observed_bytes": null,
+              "mps_current_allocated_peak_bytes": null,
+              "mps_driver_allocated_peak_bytes": null,
+              "mps_recommended_max_memory_bytes": null,
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "mps_memory_guardrail_applied": false
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.6556487671101552,
+              "weighted_f1": 0.9473944752371607,
+              "balanced_accuracy": 0.7648376385986975,
+              "accuracy": 0.9631746790578524,
+              "best_epoch": 14,
+              "total_epochs": 24
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "run_dir": "hagnn/seed_44",
+          "metadata_path": "hagnn/seed_44/metadata.json",
+          "metrics_path": "hagnn/seed_44/metrics.json",
+          "f1_per_class_path": "hagnn/seed_44/f1_per_class.json",
+          "confusion_matrix_path": "hagnn/seed_44/confusion_matrix.npy",
+          "checkpoint_path": "hagnn/seed_44/best.pt",
+          "val_metrics_path": "hagnn/seed_44/val_metrics.json",
+          "test_metrics_path": "hagnn/seed_44/test_metrics.json",
+          "best_epoch": 8,
+          "training_time_s": 24817.15,
+          "metrics": {
+            "accuracy": 0.9609648504364314,
+            "macro_f1": 0.45488647983698927,
+            "weighted_f1": 0.959833817234429,
+            "balanced_accuracy": 0.7404384029028549,
+            "f1_per_class": {
+              "0": 0.9985586349532197,
+              "1": 0.6560831432318699,
+              "2": 0.98703417871995,
+              "3": 0.0,
+              "4": 0.28335832083958024,
+              "5": 0.09622970395649048,
+              "6": 0.16294137715781493
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.45488647983698927,
+            "model": "hagnn",
+            "seed": 44,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 24817.15,
+            "best_epoch": 8,
+            "total_epochs": 18,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.7830465398236682,
+            "best_val_metric_value": 0.7830465398236682
+          },
+          "val_metrics": {
+            "accuracy": 0.9972497514921108,
+            "macro_f1": 0.7830465398236682,
+            "weighted_f1": 0.9974918030096486,
+            "balanced_accuracy": 0.8718728100842968,
+            "f1_per_class": {
+              "0": 0.9987311618835947,
+              "1": 0.9678302401485495,
+              "2": 0.7295236386471696,
+              "3": 0.9862078082312505,
+              "4": 0.15469613259668508,
+              "5": 0.6747576641185279,
+              "6": 0.9695791331399001
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.7830465398236682,
+            "model": "hagnn",
+            "seed": 44,
+            "split": "val",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 24817.15,
+            "best_epoch": 8,
+            "total_epochs": 18,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.7830465398236682,
+            "best_val_metric_value": 0.7830465398236682
+          },
+          "test_metrics": {
+            "accuracy": 0.9609648504364314,
+            "macro_f1": 0.45488647983698927,
+            "weighted_f1": 0.959833817234429,
+            "balanced_accuracy": 0.7404384029028549,
+            "f1_per_class": {
+              "0": 0.9985586349532197,
+              "1": 0.6560831432318699,
+              "2": 0.98703417871995,
+              "3": 0.0,
+              "4": 0.28335832083958024,
+              "5": 0.09622970395649048,
+              "6": 0.16294137715781493
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.45488647983698927,
+            "model": "hagnn",
+            "seed": 44,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 24817.15,
+            "best_epoch": 8,
+            "total_epochs": 18,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.7830465398236682,
+            "best_val_metric_value": 0.7830465398236682
+          },
+          "metadata": {
+            "model": "hagnn",
+            "seed": 44,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "graph_data": {
+              "window_seconds": 30,
+              "stride_seconds": 30,
+              "min_flows": 1,
+              "max_flows": 80000,
+              "serialized_flow_nodes": 25164479,
+              "unique_flow_ids": 25164479,
+              "retained_flow_ids": 25164479,
+              "flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "edge_attr_dim": 2,
+              "edge_attr_names": [
+                "src_role",
+                "dst_role"
+              ],
+              "edge_semantics": {
+                "src_host_flow": [
+                  1.0,
+                  0.0
+                ],
+                "dst_host_flow": [
+                  0.0,
+                  1.0
+                ],
+                "self_communication": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "edge_attr_storage_dtype": "uint8",
+              "precomputed_self_loops": true,
+              "gatv2_self_loop_edge_attr": [
+                0,
+                0
+              ]
+            },
+            "paths": {
+              "graphs_dir": "/Users/jaime/TFG/HA-GNN/data/graphs",
+              "processed_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/hagnn/seed_44"
+            },
+            "model_config": {
+              "name": "hagnn",
+              "input_dim": 68,
+              "host_feat_dim": 8,
+              "hidden_dim": 288,
+              "num_layers": 2,
+              "num_classes": 7,
+              "classifier_hidden_dim": 128,
+              "dropout": 0.2,
+              "attention_dropout": 0.15,
+              "activation_checkpointing": true,
+              "edge_attr_dim": 2,
+              "tangent_norm": "LayerNorm",
+              "tangent_norm_eps": 1e-05,
+              "tangent_max_norm": 15.0,
+              "residual_mode": "self_loops_plus_tangent_residual",
+              "self_loop_mode": "precomputed_or_add_remaining_self_loops",
+              "trainable_parameters": 231434,
+              "official_resmlp_trainable_parameters": 285191,
+              "trainable_parameter_ratio_vs_official_resmlp": 0.8115052719054949
+            },
+            "training_config": {
+              "patience": 10,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/hagnn/seed_44",
+              "batch_size": 4,
+              "max_graphs_per_batch": 4,
+              "accumulation_steps": 8,
+              "effective_batch_size": 32,
+              "batch_budget_metric": "num_edges",
+              "batch_budget_limit": 100000,
+              "effective_batch_budget": 800000,
+              "mps_memory_telemetry_enabled": false,
+              "mps_memory_telemetry_interval": 100,
+              "max_grad_norm": 5.0,
+              "fail_on_nonfinite": true,
+              "max_epochs": 100,
+              "device_request": "cpu",
+              "mps_per_process_memory_fraction": 0.9,
+              "optimizer": {
+                "name": "Adam",
+                "lr": 0.0005
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 5,
+                "factor": 0.5
+              }
+            },
+            "runtime_diagnostics": {
+              "telemetry_enabled": false,
+              "telemetry_interval": 100,
+              "process_rss_peak_bytes": null,
+              "process_uss_peak_bytes": null,
+              "process_phys_footprint_peak_bytes": null,
+              "process_phys_footprint_peak_observed_bytes": null,
+              "mps_current_allocated_peak_bytes": null,
+              "mps_driver_allocated_peak_bytes": null,
+              "mps_recommended_max_memory_bytes": null,
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "mps_memory_guardrail_applied": false
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.45488647983698927,
+              "weighted_f1": 0.959833817234429,
+              "balanced_accuracy": 0.7404384029028549,
+              "accuracy": 0.9609648504364314,
+              "best_epoch": 8,
+              "total_epochs": 18
+            }
+          }
+        }
+      ],
+      "benchmark": {
+        "benchmark_id": "ha-gnn-e1-official",
+        "split": "e1_hybrid",
+        "primary_metric": "macro_f1",
+        "early_stopping_metric": "val_macro_f1",
+        "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+        "benchmark_seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "split_support": {
+          "train": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 24633268,
+              "1": 141766,
+              "2": 31932,
+              "3": 244566,
+              "4": 176,
+              "5": 41221,
+              "6": 71550
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 25164479,
+            "days": [
+              "Friday-02-03-2018",
+              "Thursday-15-02-2018",
+              "Thursday-22-02-2018",
+              "Tuesday-20-02-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-28-02-2018"
+            ]
+          },
+          "val": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 5641672,
+            "days": [
+              "Friday-02-03-2018",
+              "Thursday-15-02-2018",
+              "Thursday-22-02-2018",
+              "Tuesday-20-02-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-28-02-2018"
+            ]
+          },
+          "test": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 32388937,
+            "days": [
+              "Friday-02-03-2018",
+              "Friday-16-02-2018",
+              "Friday-23-02-2018",
+              "Thursday-01-03-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-21-02-2018"
+            ]
+          }
+        },
+        "validation_present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "validation_missing_classes": [],
+        "validation_ceiling_fixed7": 1.0,
+        "validation_support_by_class": {
+          "0": 5513914,
+          "1": 51558,
+          "2": 5699,
+          "3": 45639,
+          "4": 32,
+          "5": 8623,
+          "6": 16207
+        },
+        "validation_coverage_complete": true
+      },
+      "dataset_signature": {
+        "dataset_id": "cse-cic-ids2018-improved-cns2022",
+        "dataset_version": "e1-flat-v1",
+        "fit_split": "train",
+        "train_flow_count": 25164479,
+        "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+        "graph_format_version": 7,
+        "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+        "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+        "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+        "graph_retained_flow_ids": 25164479
+      },
+      "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+      "rank": 2
+    },
+    {
+      "model": "gatv2",
+      "metrics": {
+        "macro_f1": 0.4942516614344632,
+        "macro_f1_std": 0.042163595045715145,
+        "weighted_f1": 0.9228909422098548,
+        "weighted_f1_std": 0.007928969972649568,
+        "balanced_accuracy": 0.6422139173759236,
+        "balanced_accuracy_std": 0.03726691298508825,
+        "accuracy": 0.9250941764467293,
+        "accuracy_std": 0.00445046472117549
+      },
+      "requested_seeds": [
+        42,
+        43,
+        44
+      ],
+      "valid_seeds": [
+        42,
+        43,
+        44
+      ],
+      "best_seed": 42,
+      "worst_seed": 44,
+      "run_count_requested": 3,
+      "run_count_valid": 3,
+      "runs": [
+        {
+          "seed": 42,
+          "run_dir": "gatv2/seed_42",
+          "metadata_path": "gatv2/seed_42/metadata.json",
+          "metrics_path": "gatv2/seed_42/metrics.json",
+          "f1_per_class_path": "gatv2/seed_42/f1_per_class.json",
+          "confusion_matrix_path": "gatv2/seed_42/confusion_matrix.npy",
+          "checkpoint_path": "gatv2/seed_42/best.pt",
+          "val_metrics_path": "gatv2/seed_42/val_metrics.json",
+          "test_metrics_path": "gatv2/seed_42/test_metrics.json",
+          "best_epoch": 2,
+          "training_time_s": 7191.36,
+          "metrics": {
+            "accuracy": 0.9292910724424207,
+            "macro_f1": 0.5370130740647692,
+            "weighted_f1": 0.9284439073790535,
+            "balanced_accuracy": 0.6701953059850367,
+            "f1_per_class": {
+              "0": 0.996134482880144,
+              "1": 0.6714739664676526,
+              "2": 0.21469441649899396,
+              "3": 0.3818070705250244,
+              "4": 0.4790764790764791,
+              "5": 0.878167089355625,
+              "6": 0.13773801364946564
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.5370130740647692,
+            "model": "gatv2",
+            "seed": 42,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 7191.36,
+            "best_epoch": 2,
+            "total_epochs": 12,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8627638391149884,
+            "best_val_metric_value": 0.8627638391149884
+          },
+          "val_metrics": {
+            "accuracy": 0.9995001481830209,
+            "macro_f1": 0.8627638391149884,
+            "weighted_f1": 0.9995145545710516,
+            "balanced_accuracy": 0.9208484879130213,
+            "f1_per_class": {
+              "0": 0.9997732740943888,
+              "1": 0.9967039446340026,
+              "2": 0.9515617170536161,
+              "3": 0.989674766189834,
+              "4": 0.15384615384615385,
+              "5": 0.9601876151655592,
+              "6": 0.9875994028213644
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.8627638391149884,
+            "model": "gatv2",
+            "seed": 42,
+            "split": "val",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 7191.36,
+            "best_epoch": 2,
+            "total_epochs": 12,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8627638391149884,
+            "best_val_metric_value": 0.8627638391149884
+          },
+          "test_metrics": {
+            "accuracy": 0.9292910724424207,
+            "macro_f1": 0.5370130740647692,
+            "weighted_f1": 0.9284439073790535,
+            "balanced_accuracy": 0.6701953059850367,
+            "f1_per_class": {
+              "0": 0.996134482880144,
+              "1": 0.6714739664676526,
+              "2": 0.21469441649899396,
+              "3": 0.3818070705250244,
+              "4": 0.4790764790764791,
+              "5": 0.878167089355625,
+              "6": 0.13773801364946564
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.5370130740647692,
+            "model": "gatv2",
+            "seed": 42,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 7191.36,
+            "best_epoch": 2,
+            "total_epochs": 12,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.8627638391149884,
+            "best_val_metric_value": 0.8627638391149884
+          },
+          "metadata": {
+            "model": "gatv2",
+            "seed": 42,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "graph_data": {
+              "window_seconds": 30,
+              "stride_seconds": 30,
+              "min_flows": 1,
+              "max_flows": 80000,
+              "serialized_flow_nodes": 25164479,
+              "unique_flow_ids": 25164479,
+              "retained_flow_ids": 25164479,
+              "flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "edge_attr_dim": 2,
+              "edge_attr_names": [
+                "src_role",
+                "dst_role"
+              ],
+              "edge_semantics": {
+                "src_host_flow": [
+                  1.0,
+                  0.0
+                ],
+                "dst_host_flow": [
+                  0.0,
+                  1.0
+                ],
+                "self_communication": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "edge_attr_storage_dtype": "uint8",
+              "precomputed_self_loops": true,
+              "gatv2_self_loop_edge_attr": [
+                0,
+                0
+              ]
+            },
+            "paths": {
+              "graphs_dir": "/Users/jaime/TFG/HA-GNN/data/graphs",
+              "processed_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/gatv2/seed_42"
+            },
+            "model_config": {
+              "name": "gatv2",
+              "input_dim": 68,
+              "host_feat_dim": 8,
+              "hidden_dim": 144,
+              "heads": 2,
+              "num_layers": 2,
+              "concat": false,
+              "effective_hidden_dim": 144,
+              "classifier_hidden_dim": 72,
+              "num_classes": 7,
+              "dropout": 0.15,
+              "attention_dropout": 0.1,
+              "activation_checkpointing": true,
+              "normalization": "GraphNorm",
+              "residual_mode": "pyg_native",
+              "edge_attr_dim": 2,
+              "trainable_parameters": 233575,
+              "official_resmlp_trainable_parameters": 285191,
+              "trainable_parameter_ratio_vs_official_resmlp": 0.8190125214330045
+            },
+            "training_config": {
+              "patience": 10,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/gatv2/seed_42",
+              "batch_size": 4,
+              "max_graphs_per_batch": 4,
+              "accumulation_steps": 8,
+              "effective_batch_size": 32,
+              "batch_budget_metric": "num_edges",
+              "batch_budget_limit": 100000,
+              "effective_batch_budget": 800000,
+              "mps_memory_telemetry_enabled": false,
+              "mps_memory_telemetry_interval": 100,
+              "max_epochs": 100,
+              "device_request": "cpu",
+              "mps_per_process_memory_fraction": 0.9,
+              "optimizer": {
+                "name": "AdamW",
+                "lr": 0.0003,
+                "weight_decay": 0.0001
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 5,
+                "factor": 0.5
+              }
+            },
+            "runtime_diagnostics": {
+              "telemetry_enabled": false,
+              "telemetry_interval": 100,
+              "process_rss_peak_bytes": null,
+              "process_uss_peak_bytes": null,
+              "process_phys_footprint_peak_bytes": null,
+              "process_phys_footprint_peak_observed_bytes": null,
+              "mps_current_allocated_peak_bytes": null,
+              "mps_driver_allocated_peak_bytes": null,
+              "mps_recommended_max_memory_bytes": null,
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "mps_memory_guardrail_applied": false
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.5370130740647692,
+              "weighted_f1": 0.9284439073790535,
+              "balanced_accuracy": 0.6701953059850367,
+              "accuracy": 0.9292910724424207,
+              "best_epoch": 2,
+              "total_epochs": 12
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "run_dir": "gatv2/seed_43",
+          "metadata_path": "gatv2/seed_43/metadata.json",
+          "metrics_path": "gatv2/seed_43/metrics.json",
+          "f1_per_class_path": "gatv2/seed_43/f1_per_class.json",
+          "confusion_matrix_path": "gatv2/seed_43/confusion_matrix.npy",
+          "checkpoint_path": "gatv2/seed_43/best.pt",
+          "val_metrics_path": "gatv2/seed_43/val_metrics.json",
+          "test_metrics_path": "gatv2/seed_43/test_metrics.json",
+          "best_epoch": 1,
+          "training_time_s": 6447.98,
+          "metrics": {
+            "accuracy": 0.9270576863945859,
+            "macro_f1": 0.5088605274030165,
+            "weighted_f1": 0.9285510632435972,
+            "balanced_accuracy": 0.5895448618885745,
+            "f1_per_class": {
+              "0": 0.9947040388543149,
+              "1": 0.6568834288630409,
+              "2": 0.3635585920699543,
+              "3": 0.1823248271148745,
+              "4": 0.4377104377104377,
+              "5": 0.8173409867304966,
+              "6": 0.10950138047799671
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.5088605274030165,
+            "model": "gatv2",
+            "seed": 43,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 6447.98,
+            "best_epoch": 1,
+            "total_epochs": 11,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9039604437011016,
+            "best_val_metric_value": 0.9039604437011016
+          },
+          "val_metrics": {
+            "accuracy": 0.9989182284968002,
+            "macro_f1": 0.9039604437011016,
+            "weighted_f1": 0.9989417542758423,
+            "balanced_accuracy": 0.9034571950011053,
+            "f1_per_class": {
+              "0": 0.99948917576046,
+              "1": 0.9960396422154821,
+              "2": 0.900471621401854,
+              "3": 0.9767969295184926,
+              "4": 0.5454545454545454,
+              "5": 0.9791037977566475,
+              "6": 0.9303673938002296
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.9039604437011016,
+            "model": "gatv2",
+            "seed": 43,
+            "split": "val",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 6447.98,
+            "best_epoch": 1,
+            "total_epochs": 11,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9039604437011016,
+            "best_val_metric_value": 0.9039604437011016
+          },
+          "test_metrics": {
+            "accuracy": 0.9270576863945859,
+            "macro_f1": 0.5088605274030165,
+            "weighted_f1": 0.9285510632435972,
+            "balanced_accuracy": 0.5895448618885745,
+            "f1_per_class": {
+              "0": 0.9947040388543149,
+              "1": 0.6568834288630409,
+              "2": 0.3635585920699543,
+              "3": 0.1823248271148745,
+              "4": 0.4377104377104377,
+              "5": 0.8173409867304966,
+              "6": 0.10950138047799671
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.5088605274030165,
+            "model": "gatv2",
+            "seed": 43,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 6447.98,
+            "best_epoch": 1,
+            "total_epochs": 11,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.9039604437011016,
+            "best_val_metric_value": 0.9039604437011016
+          },
+          "metadata": {
+            "model": "gatv2",
+            "seed": 43,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "graph_data": {
+              "window_seconds": 30,
+              "stride_seconds": 30,
+              "min_flows": 1,
+              "max_flows": 80000,
+              "serialized_flow_nodes": 25164479,
+              "unique_flow_ids": 25164479,
+              "retained_flow_ids": 25164479,
+              "flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "edge_attr_dim": 2,
+              "edge_attr_names": [
+                "src_role",
+                "dst_role"
+              ],
+              "edge_semantics": {
+                "src_host_flow": [
+                  1.0,
+                  0.0
+                ],
+                "dst_host_flow": [
+                  0.0,
+                  1.0
+                ],
+                "self_communication": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "edge_attr_storage_dtype": "uint8",
+              "precomputed_self_loops": true,
+              "gatv2_self_loop_edge_attr": [
+                0,
+                0
+              ]
+            },
+            "paths": {
+              "graphs_dir": "/Users/jaime/TFG/HA-GNN/data/graphs",
+              "processed_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/gatv2/seed_43"
+            },
+            "model_config": {
+              "name": "gatv2",
+              "input_dim": 68,
+              "host_feat_dim": 8,
+              "hidden_dim": 144,
+              "heads": 2,
+              "num_layers": 2,
+              "concat": false,
+              "effective_hidden_dim": 144,
+              "classifier_hidden_dim": 72,
+              "num_classes": 7,
+              "dropout": 0.15,
+              "attention_dropout": 0.1,
+              "activation_checkpointing": true,
+              "normalization": "GraphNorm",
+              "residual_mode": "pyg_native",
+              "edge_attr_dim": 2,
+              "trainable_parameters": 233575,
+              "official_resmlp_trainable_parameters": 285191,
+              "trainable_parameter_ratio_vs_official_resmlp": 0.8190125214330045
+            },
+            "training_config": {
+              "patience": 10,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/gatv2/seed_43",
+              "batch_size": 4,
+              "max_graphs_per_batch": 4,
+              "accumulation_steps": 8,
+              "effective_batch_size": 32,
+              "batch_budget_metric": "num_edges",
+              "batch_budget_limit": 100000,
+              "effective_batch_budget": 800000,
+              "mps_memory_telemetry_enabled": false,
+              "mps_memory_telemetry_interval": 100,
+              "max_epochs": 100,
+              "device_request": "cpu",
+              "mps_per_process_memory_fraction": 0.9,
+              "optimizer": {
+                "name": "AdamW",
+                "lr": 0.0003,
+                "weight_decay": 0.0001
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 5,
+                "factor": 0.5
+              }
+            },
+            "runtime_diagnostics": {
+              "telemetry_enabled": false,
+              "telemetry_interval": 100,
+              "process_rss_peak_bytes": null,
+              "process_uss_peak_bytes": null,
+              "process_phys_footprint_peak_bytes": null,
+              "process_phys_footprint_peak_observed_bytes": null,
+              "mps_current_allocated_peak_bytes": null,
+              "mps_driver_allocated_peak_bytes": null,
+              "mps_recommended_max_memory_bytes": null,
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "mps_memory_guardrail_applied": false
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.5088605274030165,
+              "weighted_f1": 0.9285510632435972,
+              "balanced_accuracy": 0.5895448618885745,
+              "accuracy": 0.9270576863945859,
+              "best_epoch": 1,
+              "total_epochs": 11
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "run_dir": "gatv2/seed_44",
+          "metadata_path": "gatv2/seed_44/metadata.json",
+          "metrics_path": "gatv2/seed_44/metrics.json",
+          "f1_per_class_path": "gatv2/seed_44/f1_per_class.json",
+          "confusion_matrix_path": "gatv2/seed_44/confusion_matrix.npy",
+          "checkpoint_path": "gatv2/seed_44/best.pt",
+          "val_metrics_path": "gatv2/seed_44/val_metrics.json",
+          "test_metrics_path": "gatv2/seed_44/test_metrics.json",
+          "best_epoch": 6,
+          "training_time_s": 10959.71,
+          "metrics": {
+            "accuracy": 0.9189337705031814,
+            "macro_f1": 0.436881382835604,
+            "weighted_f1": 0.9116778560069136,
+            "balanced_accuracy": 0.6669015842541596,
+            "f1_per_class": {
+              "0": 0.9900940937899252,
+              "1": 0.6878551691778322,
+              "2": 0.2377786940147094,
+              "3": 0.004725958642842803,
+              "4": 0.18527918781725888,
+              "5": 0.820509609966819,
+              "6": 0.131926966439841
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.436881382835604,
+            "model": "gatv2",
+            "seed": 44,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 10959.71,
+            "best_epoch": 6,
+            "total_epochs": 16,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.883251136475707,
+            "best_val_metric_value": 0.883251136475707
+          },
+          "val_metrics": {
+            "accuracy": 0.9994577848552698,
+            "macro_f1": 0.883251136475707,
+            "weighted_f1": 0.9994732562138599,
+            "balanced_accuracy": 0.9766462569689578,
+            "f1_per_class": {
+              "0": 0.9997982027254513,
+              "1": 0.9973112559723001,
+              "2": 0.9471100956249471,
+              "3": 0.9888767383548177,
+              "4": 0.33532934131736525,
+              "5": 0.9342875731945348,
+              "6": 0.9800447481405333
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.883251136475707,
+            "model": "gatv2",
+            "seed": 44,
+            "split": "val",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 10959.71,
+            "best_epoch": 6,
+            "total_epochs": 16,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.883251136475707,
+            "best_val_metric_value": 0.883251136475707
+          },
+          "test_metrics": {
+            "accuracy": 0.9189337705031814,
+            "macro_f1": 0.436881382835604,
+            "weighted_f1": 0.9116778560069136,
+            "balanced_accuracy": 0.6669015842541596,
+            "f1_per_class": {
+              "0": 0.9900940937899252,
+              "1": 0.6878551691778322,
+              "2": 0.2377786940147094,
+              "3": 0.004725958642842803,
+              "4": 0.18527918781725888,
+              "5": 0.820509609966819,
+              "6": 0.131926966439841
+            },
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "macro_f1_present": 0.436881382835604,
+            "model": "gatv2",
+            "seed": 44,
+            "split": "test",
+            "batch_size": 4,
+            "max_graphs_per_batch": 4,
+            "batch_budget_metric": "num_edges",
+            "batch_budget_limit": 100000,
+            "accumulation_steps": 8,
+            "effective_batch_size": 32,
+            "effective_batch_budget": 800000,
+            "training_time_s": 10959.71,
+            "best_epoch": 6,
+            "total_epochs": 16,
+            "monitor_metric": "val_macro_f1",
+            "best_metric_value": 0.883251136475707,
+            "best_val_metric_value": 0.883251136475707
+          },
+          "metadata": {
+            "model": "gatv2",
+            "seed": 44,
+            "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+            "status": "success",
+            "benchmark": {
+              "benchmark_id": "ha-gnn-e1-official",
+              "split": "e1_hybrid",
+              "primary_metric": "macro_f1",
+              "early_stopping_metric": "val_macro_f1",
+              "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+              "benchmark_seeds": [
+                42,
+                43,
+                44,
+                45,
+                46
+              ],
+              "split_support": {
+                "train": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 24633268,
+                    "1": 141766,
+                    "2": 31932,
+                    "3": 244566,
+                    "4": 176,
+                    "5": 41221,
+                    "6": 71550
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 25164479,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "val": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 5513914,
+                    "1": 51558,
+                    "2": 5699,
+                    "3": 45639,
+                    "4": 32,
+                    "5": 8623,
+                    "6": 16207
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 5641672,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Thursday-15-02-2018",
+                    "Thursday-22-02-2018",
+                    "Tuesday-20-02-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-28-02-2018"
+                  ]
+                },
+                "test": {
+                  "present_classes": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "missing_classes": [],
+                  "support_by_class": {
+                    "0": 29206247,
+                    "1": 199747,
+                    "2": 1803246,
+                    "3": 1084194,
+                    "4": 230,
+                    "5": 39847,
+                    "6": 55426
+                  },
+                  "ceiling_fixed7": 1.0,
+                  "coverage_complete": true,
+                  "num_rows": 32388937,
+                  "days": [
+                    "Friday-02-03-2018",
+                    "Friday-16-02-2018",
+                    "Friday-23-02-2018",
+                    "Thursday-01-03-2018",
+                    "Wednesday-14-02-2018",
+                    "Wednesday-21-02-2018"
+                  ]
+                }
+              },
+              "validation_present_classes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "validation_missing_classes": [],
+              "validation_ceiling_fixed7": 1.0,
+              "validation_support_by_class": {
+                "0": 5513914,
+                "1": 51558,
+                "2": 5699,
+                "3": 45639,
+                "4": 32,
+                "5": 8623,
+                "6": 16207
+              },
+              "validation_coverage_complete": true
+            },
+            "dataset_signature": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "dataset": {
+              "dataset_id": "cse-cic-ids2018-improved-cns2022",
+              "dataset_version": "e1-flat-v1",
+              "fit_split": "train",
+              "train_flow_count": 25164479,
+              "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+              "graph_format_version": 7,
+              "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+              "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "graph_retained_flow_ids": 25164479
+            },
+            "graph_data": {
+              "window_seconds": 30,
+              "stride_seconds": 30,
+              "min_flows": 1,
+              "max_flows": 80000,
+              "serialized_flow_nodes": 25164479,
+              "unique_flow_ids": 25164479,
+              "retained_flow_ids": 25164479,
+              "flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+              "flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+              "edge_attr_dim": 2,
+              "edge_attr_names": [
+                "src_role",
+                "dst_role"
+              ],
+              "edge_semantics": {
+                "src_host_flow": [
+                  1.0,
+                  0.0
+                ],
+                "dst_host_flow": [
+                  0.0,
+                  1.0
+                ],
+                "self_communication": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "edge_attr_storage_dtype": "uint8",
+              "precomputed_self_loops": true,
+              "gatv2_self_loop_edge_attr": [
+                0,
+                0
+              ]
+            },
+            "paths": {
+              "graphs_dir": "/Users/jaime/TFG/HA-GNN/data/graphs",
+              "processed_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+              "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/gatv2/seed_44"
+            },
+            "model_config": {
+              "name": "gatv2",
+              "input_dim": 68,
+              "host_feat_dim": 8,
+              "hidden_dim": 144,
+              "heads": 2,
+              "num_layers": 2,
+              "concat": false,
+              "effective_hidden_dim": 144,
+              "classifier_hidden_dim": 72,
+              "num_classes": 7,
+              "dropout": 0.15,
+              "attention_dropout": 0.1,
+              "activation_checkpointing": true,
+              "normalization": "GraphNorm",
+              "residual_mode": "pyg_native",
+              "edge_attr_dim": 2,
+              "trainable_parameters": 233575,
+              "official_resmlp_trainable_parameters": 285191,
+              "trainable_parameter_ratio_vs_official_resmlp": 0.8190125214330045
+            },
+            "training_config": {
+              "patience": 10,
+              "monitor_metric": "val_macro_f1",
+              "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/gatv2/seed_44",
+              "batch_size": 4,
+              "max_graphs_per_batch": 4,
+              "accumulation_steps": 8,
+              "effective_batch_size": 32,
+              "batch_budget_metric": "num_edges",
+              "batch_budget_limit": 100000,
+              "effective_batch_budget": 800000,
+              "mps_memory_telemetry_enabled": false,
+              "mps_memory_telemetry_interval": 100,
+              "max_epochs": 100,
+              "device_request": "cpu",
+              "mps_per_process_memory_fraction": 0.9,
+              "optimizer": {
+                "name": "AdamW",
+                "lr": 0.0003,
+                "weight_decay": 0.0001
+              },
+              "scheduler": {
+                "name": "ReduceLROnPlateau",
+                "mode": "max",
+                "patience": 5,
+                "factor": 0.5
+              }
+            },
+            "runtime_diagnostics": {
+              "telemetry_enabled": false,
+              "telemetry_interval": 100,
+              "process_rss_peak_bytes": null,
+              "process_uss_peak_bytes": null,
+              "process_phys_footprint_peak_bytes": null,
+              "process_phys_footprint_peak_observed_bytes": null,
+              "mps_current_allocated_peak_bytes": null,
+              "mps_driver_allocated_peak_bytes": null,
+              "mps_recommended_max_memory_bytes": null,
+              "device_resolved": "cpu",
+              "device_reason": "Explicit CPU policy.",
+              "mps_available": true,
+              "pytorch_enable_mps_fallback": true,
+              "mps_memory_guardrail_applied": false
+            },
+            "artifacts": {
+              "metadata": "metadata.json",
+              "metrics": "metrics.json",
+              "f1_per_class": "f1_per_class.json",
+              "confusion_matrix": "confusion_matrix.npy",
+              "history": "history.json",
+              "best_checkpoint": "best.pt",
+              "val_metrics": "val_metrics.json",
+              "val_f1_per_class": "val_f1_per_class.json",
+              "val_confusion_matrix": "val_confusion_matrix.npy",
+              "test_metrics": "test_metrics.json",
+              "test_f1_per_class": "test_f1_per_class.json",
+              "test_confusion_matrix": "test_confusion_matrix.npy"
+            },
+            "result_summary": {
+              "macro_f1": 0.436881382835604,
+              "weighted_f1": 0.9116778560069136,
+              "balanced_accuracy": 0.6669015842541596,
+              "accuracy": 0.9189337705031814,
+              "best_epoch": 6,
+              "total_epochs": 16
+            }
+          }
+        }
+      ],
+      "benchmark": {
+        "benchmark_id": "ha-gnn-e1-official",
+        "split": "e1_hybrid",
+        "primary_metric": "macro_f1",
+        "early_stopping_metric": "val_macro_f1",
+        "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+        "benchmark_seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "split_support": {
+          "train": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 24633268,
+              "1": 141766,
+              "2": 31932,
+              "3": 244566,
+              "4": 176,
+              "5": 41221,
+              "6": 71550
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 25164479,
+            "days": [
+              "Friday-02-03-2018",
+              "Thursday-15-02-2018",
+              "Thursday-22-02-2018",
+              "Tuesday-20-02-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-28-02-2018"
+            ]
+          },
+          "val": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 5513914,
+              "1": 51558,
+              "2": 5699,
+              "3": 45639,
+              "4": 32,
+              "5": 8623,
+              "6": 16207
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 5641672,
+            "days": [
+              "Friday-02-03-2018",
+              "Thursday-15-02-2018",
+              "Thursday-22-02-2018",
+              "Tuesday-20-02-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-28-02-2018"
+            ]
+          },
+          "test": {
+            "present_classes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "missing_classes": [],
+            "support_by_class": {
+              "0": 29206247,
+              "1": 199747,
+              "2": 1803246,
+              "3": 1084194,
+              "4": 230,
+              "5": 39847,
+              "6": 55426
+            },
+            "ceiling_fixed7": 1.0,
+            "coverage_complete": true,
+            "num_rows": 32388937,
+            "days": [
+              "Friday-02-03-2018",
+              "Friday-16-02-2018",
+              "Friday-23-02-2018",
+              "Thursday-01-03-2018",
+              "Wednesday-14-02-2018",
+              "Wednesday-21-02-2018"
+            ]
+          }
+        },
+        "validation_present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "validation_missing_classes": [],
+        "validation_ceiling_fixed7": 1.0,
+        "validation_support_by_class": {
+          "0": 5513914,
+          "1": 51558,
+          "2": 5699,
+          "3": 45639,
+          "4": 32,
+          "5": 8623,
+          "6": 16207
+        },
+        "validation_coverage_complete": true
+      },
+      "dataset_signature": {
+        "dataset_id": "cse-cic-ids2018-improved-cns2022",
+        "dataset_version": "e1-flat-v1",
+        "fit_split": "train",
+        "train_flow_count": 25164479,
+        "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+        "graph_format_version": 7,
+        "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+        "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+        "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+        "graph_retained_flow_ids": 25164479
+      },
+      "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+      "rank": 3
+    }
+  ],
+  "recommendation": {
+    "winner": "mlp",
+    "metric": "macro_f1",
+    "macro_f1_mean": 0.6536432365443949,
+    "macro_f1_std": 0.009527886953192413,
+    "best_seed": 44,
+    "run_count": 3,
+    "reason": "highest mean macro_f1 across the requested official runs"
+  }
+}

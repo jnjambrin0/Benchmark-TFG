@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.9609648504364314,
+  "macro_f1": 0.45488647983698927,
+  "weighted_f1": 0.959833817234429,
+  "balanced_accuracy": 0.7404384029028549,
+  "f1_per_class": {
+    "0": 0.9985586349532197,
+    "1": 0.6560831432318699,
+    "2": 0.98703417871995,
+    "3": 0.0,
+    "4": 0.28335832083958024,
+    "5": 0.09622970395649048,
+    "6": 0.16294137715781493
+  },
+  "present_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "missing_classes": [],
+  "support_by_class": {
+    "0": 29206247,
+    "1": 199747,
+    "2": 1803246,
+    "3": 1084194,
+    "4": 230,
+    "5": 39847,
+    "6": 55426
+  },
+  "ceiling_fixed7": 1.0,
+  "macro_f1_present": 0.45488647983698927,
+  "model": "hagnn",
+  "seed": 44,
+  "split": "test",
+  "batch_size": 4,
+  "max_graphs_per_batch": 4,
+  "batch_budget_metric": "num_edges",
+  "batch_budget_limit": 100000,
+  "accumulation_steps": 8,
+  "effective_batch_size": 32,
+  "effective_batch_budget": 800000,
+  "training_time_s": 24817.15,
+  "best_epoch": 8,
+  "total_epochs": 18,
+  "monitor_metric": "val_macro_f1",
+  "best_metric_value": 0.7830465398236682,
+  "best_val_metric_value": 0.7830465398236682
+}

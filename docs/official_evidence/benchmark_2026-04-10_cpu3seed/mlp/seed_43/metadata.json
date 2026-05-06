@@ -1,0 +1,303 @@
+{
+  "model": "mlp",
+  "seed": 43,
+  "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+  "status": "success",
+  "benchmark": {
+    "benchmark_id": "ha-gnn-e1-official",
+    "split": "e1_hybrid",
+    "primary_metric": "macro_f1",
+    "early_stopping_metric": "val_macro_f1",
+    "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+    "benchmark_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "split_support": {
+      "train": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 24633268,
+          "1": 141766,
+          "2": 31932,
+          "3": 244566,
+          "4": 176,
+          "5": 41221,
+          "6": 71550
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 25164479,
+        "days": [
+          "Friday-02-03-2018",
+          "Thursday-15-02-2018",
+          "Thursday-22-02-2018",
+          "Tuesday-20-02-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-28-02-2018"
+        ]
+      },
+      "val": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 5513914,
+          "1": 51558,
+          "2": 5699,
+          "3": 45639,
+          "4": 32,
+          "5": 8623,
+          "6": 16207
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 5641672,
+        "days": [
+          "Friday-02-03-2018",
+          "Thursday-15-02-2018",
+          "Thursday-22-02-2018",
+          "Tuesday-20-02-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-28-02-2018"
+        ]
+      },
+      "test": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 29206247,
+          "1": 199747,
+          "2": 1803246,
+          "3": 1084194,
+          "4": 230,
+          "5": 39847,
+          "6": 55426
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 32388937,
+        "days": [
+          "Friday-02-03-2018",
+          "Friday-16-02-2018",
+          "Friday-23-02-2018",
+          "Thursday-01-03-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-21-02-2018"
+        ]
+      }
+    },
+    "validation_present_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "validation_missing_classes": [],
+    "validation_ceiling_fixed7": 1.0,
+    "validation_support_by_class": {
+      "0": 5513914,
+      "1": 51558,
+      "2": 5699,
+      "3": 45639,
+      "4": 32,
+      "5": 8623,
+      "6": 16207
+    },
+    "validation_coverage_complete": true
+  },
+  "dataset_signature": {
+    "dataset_id": "cse-cic-ids2018-improved-cns2022",
+    "dataset_version": "e1-flat-v1",
+    "fit_split": "train",
+    "train_flow_count": 25164479,
+    "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523"
+  },
+  "dataset": {
+    "dataset_id": "cse-cic-ids2018-improved-cns2022",
+    "dataset_version": "e1-flat-v1",
+    "fit_split": "train",
+    "train_flow_count": 25164479,
+    "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+    "feature_count": 68,
+    "feature_cols": [
+      "Flow Duration",
+      "Total Fwd Packet",
+      "Total Bwd packets",
+      "Total Length of Fwd Packet",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean",
+      "Fwd Packet Length Std",
+      "Bwd Packet Length Max",
+      "Bwd Packet Length Min",
+      "Bwd Packet Length Mean",
+      "Bwd Packet Length Std",
+      "Flow Bytes/s",
+      "Flow Packets/s",
+      "Flow IAT Mean",
+      "Flow IAT Std",
+      "Flow IAT Max",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Mean",
+      "Fwd IAT Std",
+      "Fwd IAT Max",
+      "Fwd IAT Min",
+      "Bwd IAT Mean",
+      "Bwd IAT Std",
+      "Bwd IAT Max",
+      "Bwd IAT Min",
+      "Fwd PSH Flags",
+      "Bwd PSH Flags",
+      "Fwd URG Flags",
+      "Fwd RST Flags",
+      "Bwd RST Flags",
+      "Fwd Header Length",
+      "Bwd Header Length",
+      "Packet Length Max",
+      "Packet Length Mean",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "FIN Flag Count",
+      "SYN Flag Count",
+      "RST Flag Count",
+      "PSH Flag Count",
+      "ACK Flag Count",
+      "CWR Flag Count",
+      "ECE Flag Count",
+      "Down/Up Ratio",
+      "Fwd Bytes/Bulk Avg",
+      "Fwd Packet/Bulk Avg",
+      "Fwd Bulk Rate Avg",
+      "Bwd Bytes/Bulk Avg",
+      "Bwd Bulk Rate Avg",
+      "Subflow Fwd Packets",
+      "Subflow Fwd Bytes",
+      "Subflow Bwd Packets",
+      "Subflow Bwd Bytes",
+      "FWD Init Win Bytes",
+      "Bwd Init Win Bytes",
+      "Fwd Act Data Pkts",
+      "Fwd Seg Size Min",
+      "Active Mean",
+      "Active Std",
+      "Active Max",
+      "Active Min",
+      "Idle Std",
+      "Idle Min",
+      "ICMP Code",
+      "ICMP Type",
+      "Total TCP Flow Time"
+    ],
+    "num_rows": {
+      "train": 25164479,
+      "val": 5641672,
+      "test": 32388937
+    }
+  },
+  "paths": {
+    "data_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+    "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/mlp/seed_43"
+  },
+  "model_config": {
+    "name": "mlp",
+    "architecture": "resmlp",
+    "input_dim": 68,
+    "output_dim": 7,
+    "hidden_dim": 256,
+    "num_blocks": 4,
+    "dropout": 0.2,
+    "activation": "GELU",
+    "normalization": "LayerNorm",
+    "residual": true,
+    "num_classes": 7
+  },
+  "training_config": {
+    "patience": 12,
+    "monitor_metric": "val_macro_f1",
+    "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/mlp/seed_43",
+    "max_grad_norm": 1.0,
+    "fail_on_nonfinite": true,
+    "device_request": "cpu",
+    "device_resolved": "cpu",
+    "device_reason": "Explicit CPU policy.",
+    "mps_available": true,
+    "pytorch_enable_mps_fallback": true,
+    "batch_size": 4096,
+    "max_epochs": 100,
+    "class_weights": [
+      0.0021317072678357363,
+      0.02809975855052471,
+      0.05920733883976936,
+      0.021393928676843643,
+      0.797502875328064,
+      0.05211098864674568,
+      0.03955339640378952
+    ],
+    "optimizer": {
+      "name": "AdamW",
+      "lr": 0.0003,
+      "final_lr": 0.0003,
+      "weight_decay": 0.0001
+    },
+    "scheduler": {
+      "name": "ReduceLROnPlateau",
+      "mode": "max",
+      "patience": 4,
+      "factor": 0.5
+    }
+  },
+  "artifacts": {
+    "metadata": "metadata.json",
+    "metrics": "metrics.json",
+    "f1_per_class": "f1_per_class.json",
+    "confusion_matrix": "confusion_matrix.npy",
+    "history": "history.json",
+    "best_checkpoint": "best.pt",
+    "val_metrics": "val_metrics.json",
+    "val_f1_per_class": "val_f1_per_class.json",
+    "val_confusion_matrix": "val_confusion_matrix.npy",
+    "test_metrics": "test_metrics.json",
+    "test_f1_per_class": "test_f1_per_class.json",
+    "test_confusion_matrix": "test_confusion_matrix.npy"
+  },
+  "result_summary": {
+    "macro_f1": 0.6409180318779303,
+    "weighted_f1": 0.8655881919581425,
+    "balanced_accuracy": 0.6316716167356865,
+    "accuracy": 0.9078058968097656,
+    "best_epoch": 52,
+    "total_epochs": 64
+  }
+}

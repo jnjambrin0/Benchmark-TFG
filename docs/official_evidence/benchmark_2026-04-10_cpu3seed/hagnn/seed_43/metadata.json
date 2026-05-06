@@ -1,0 +1,292 @@
+{
+  "model": "hagnn",
+  "seed": 43,
+  "git_commit": "73dfc908775750dc3d8cfd45c1f09e6206a306f7",
+  "status": "success",
+  "benchmark": {
+    "benchmark_id": "ha-gnn-e1-official",
+    "split": "e1_hybrid",
+    "primary_metric": "macro_f1",
+    "early_stopping_metric": "val_macro_f1",
+    "early_stopping_metric_reason": "official macro_f1 over 7 classes",
+    "benchmark_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "split_support": {
+      "train": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 24633268,
+          "1": 141766,
+          "2": 31932,
+          "3": 244566,
+          "4": 176,
+          "5": 41221,
+          "6": 71550
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 25164479,
+        "days": [
+          "Friday-02-03-2018",
+          "Thursday-15-02-2018",
+          "Thursday-22-02-2018",
+          "Tuesday-20-02-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-28-02-2018"
+        ]
+      },
+      "val": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 5513914,
+          "1": 51558,
+          "2": 5699,
+          "3": 45639,
+          "4": 32,
+          "5": 8623,
+          "6": 16207
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 5641672,
+        "days": [
+          "Friday-02-03-2018",
+          "Thursday-15-02-2018",
+          "Thursday-22-02-2018",
+          "Tuesday-20-02-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-28-02-2018"
+        ]
+      },
+      "test": {
+        "present_classes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "missing_classes": [],
+        "support_by_class": {
+          "0": 29206247,
+          "1": 199747,
+          "2": 1803246,
+          "3": 1084194,
+          "4": 230,
+          "5": 39847,
+          "6": 55426
+        },
+        "ceiling_fixed7": 1.0,
+        "coverage_complete": true,
+        "num_rows": 32388937,
+        "days": [
+          "Friday-02-03-2018",
+          "Friday-16-02-2018",
+          "Friday-23-02-2018",
+          "Thursday-01-03-2018",
+          "Wednesday-14-02-2018",
+          "Wednesday-21-02-2018"
+        ]
+      }
+    },
+    "validation_present_classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "validation_missing_classes": [],
+    "validation_ceiling_fixed7": 1.0,
+    "validation_support_by_class": {
+      "0": 5513914,
+      "1": 51558,
+      "2": 5699,
+      "3": 45639,
+      "4": 32,
+      "5": 8623,
+      "6": 16207
+    },
+    "validation_coverage_complete": true
+  },
+  "dataset_signature": {
+    "dataset_id": "cse-cic-ids2018-improved-cns2022",
+    "dataset_version": "e1-flat-v1",
+    "fit_split": "train",
+    "train_flow_count": 25164479,
+    "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+    "graph_format_version": 7,
+    "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+    "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+    "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+    "graph_retained_flow_ids": 25164479
+  },
+  "dataset": {
+    "dataset_id": "cse-cic-ids2018-improved-cns2022",
+    "dataset_version": "e1-flat-v1",
+    "fit_split": "train",
+    "train_flow_count": 25164479,
+    "train_flow_id_fingerprint": "3267fcdd481ebf5170b4dbdfb765b39a86c1902e6c5f87233c32d952ecfc4523",
+    "graph_format_version": 7,
+    "source_parquet_fingerprint": "231481253d0e48f6ea0052e7c7ce37bbd3c16deef9876405f18908ae1fa9e6e3",
+    "graph_flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+    "graph_flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+    "graph_retained_flow_ids": 25164479
+  },
+  "graph_data": {
+    "window_seconds": 30,
+    "stride_seconds": 30,
+    "min_flows": 1,
+    "max_flows": 80000,
+    "serialized_flow_nodes": 25164479,
+    "unique_flow_ids": 25164479,
+    "retained_flow_ids": 25164479,
+    "flow_id_fingerprint": "1991d0777f2d1071238af56bdf51d2150fbb5f792a24f997a702c9b4bf2f2d4b",
+    "flow_id_set_fingerprint": "b290f76f0fd9cfe91a94d613119b79da3a0030c5604f6d875b0fb0e4e1150004",
+    "edge_attr_dim": 2,
+    "edge_attr_names": [
+      "src_role",
+      "dst_role"
+    ],
+    "edge_semantics": {
+      "src_host_flow": [
+        1.0,
+        0.0
+      ],
+      "dst_host_flow": [
+        0.0,
+        1.0
+      ],
+      "self_communication": [
+        1.0,
+        1.0
+      ]
+    },
+    "edge_attr_storage_dtype": "uint8",
+    "precomputed_self_loops": true,
+    "gatv2_self_loop_edge_attr": [
+      0,
+      0
+    ]
+  },
+  "paths": {
+    "graphs_dir": "/Users/jaime/TFG/HA-GNN/data/graphs",
+    "processed_dir": "/Users/jaime/TFG/HA-GNN/data/processed",
+    "output_dir": "results/official_benchmark_2026-04-10_cpu3seed/hagnn/seed_43"
+  },
+  "model_config": {
+    "name": "hagnn",
+    "input_dim": 68,
+    "host_feat_dim": 8,
+    "hidden_dim": 288,
+    "num_layers": 2,
+    "num_classes": 7,
+    "classifier_hidden_dim": 128,
+    "dropout": 0.2,
+    "attention_dropout": 0.15,
+    "activation_checkpointing": true,
+    "edge_attr_dim": 2,
+    "tangent_norm": "LayerNorm",
+    "tangent_norm_eps": 1e-05,
+    "tangent_max_norm": 15.0,
+    "residual_mode": "self_loops_plus_tangent_residual",
+    "self_loop_mode": "precomputed_or_add_remaining_self_loops",
+    "trainable_parameters": 231434,
+    "official_resmlp_trainable_parameters": 285191,
+    "trainable_parameter_ratio_vs_official_resmlp": 0.8115052719054949
+  },
+  "training_config": {
+    "patience": 10,
+    "monitor_metric": "val_macro_f1",
+    "checkpoint_dir": "results/official_benchmark_2026-04-10_cpu3seed/hagnn/seed_43",
+    "batch_size": 4,
+    "max_graphs_per_batch": 4,
+    "accumulation_steps": 8,
+    "effective_batch_size": 32,
+    "batch_budget_metric": "num_edges",
+    "batch_budget_limit": 100000,
+    "effective_batch_budget": 800000,
+    "mps_memory_telemetry_enabled": false,
+    "mps_memory_telemetry_interval": 100,
+    "max_grad_norm": 5.0,
+    "fail_on_nonfinite": true,
+    "max_epochs": 100,
+    "device_request": "cpu",
+    "mps_per_process_memory_fraction": 0.9,
+    "optimizer": {
+      "name": "Adam",
+      "lr": 0.0005
+    },
+    "scheduler": {
+      "name": "ReduceLROnPlateau",
+      "mode": "max",
+      "patience": 5,
+      "factor": 0.5
+    }
+  },
+  "runtime_diagnostics": {
+    "telemetry_enabled": false,
+    "telemetry_interval": 100,
+    "process_rss_peak_bytes": null,
+    "process_uss_peak_bytes": null,
+    "process_phys_footprint_peak_bytes": null,
+    "process_phys_footprint_peak_observed_bytes": null,
+    "mps_current_allocated_peak_bytes": null,
+    "mps_driver_allocated_peak_bytes": null,
+    "mps_recommended_max_memory_bytes": null,
+    "device_resolved": "cpu",
+    "device_reason": "Explicit CPU policy.",
+    "mps_available": true,
+    "pytorch_enable_mps_fallback": true,
+    "mps_memory_guardrail_applied": false
+  },
+  "artifacts": {
+    "metadata": "metadata.json",
+    "metrics": "metrics.json",
+    "f1_per_class": "f1_per_class.json",
+    "confusion_matrix": "confusion_matrix.npy",
+    "history": "history.json",
+    "best_checkpoint": "best.pt",
+    "val_metrics": "val_metrics.json",
+    "val_f1_per_class": "val_f1_per_class.json",
+    "val_confusion_matrix": "val_confusion_matrix.npy",
+    "test_metrics": "test_metrics.json",
+    "test_f1_per_class": "test_f1_per_class.json",
+    "test_confusion_matrix": "test_confusion_matrix.npy"
+  },
+  "result_summary": {
+    "macro_f1": 0.6556487671101552,
+    "weighted_f1": 0.9473944752371607,
+    "balanced_accuracy": 0.7648376385986975,
+    "accuracy": 0.9631746790578524,
+    "best_epoch": 14,
+    "total_epochs": 24
+  }
+}

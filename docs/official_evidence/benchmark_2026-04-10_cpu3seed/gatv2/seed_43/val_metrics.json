@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.9989182284968002,
+  "macro_f1": 0.9039604437011016,
+  "weighted_f1": 0.9989417542758423,
+  "balanced_accuracy": 0.9034571950011053,
+  "f1_per_class": {
+    "0": 0.99948917576046,
+    "1": 0.9960396422154821,
+    "2": 0.900471621401854,
+    "3": 0.9767969295184926,
+    "4": 0.5454545454545454,
+    "5": 0.9791037977566475,
+    "6": 0.9303673938002296
+  },
+  "present_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "missing_classes": [],
+  "support_by_class": {
+    "0": 5513914,
+    "1": 51558,
+    "2": 5699,
+    "3": 45639,
+    "4": 32,
+    "5": 8623,
+    "6": 16207
+  },
+  "ceiling_fixed7": 1.0,
+  "macro_f1_present": 0.9039604437011016,
+  "model": "gatv2",
+  "seed": 43,
+  "split": "val",
+  "batch_size": 4,
+  "max_graphs_per_batch": 4,
+  "batch_budget_metric": "num_edges",
+  "batch_budget_limit": 100000,
+  "accumulation_steps": 8,
+  "effective_batch_size": 32,
+  "effective_batch_budget": 800000,
+  "training_time_s": 6447.98,
+  "best_epoch": 1,
+  "total_epochs": 11,
+  "monitor_metric": "val_macro_f1",
+  "best_metric_value": 0.9039604437011016,
+  "best_val_metric_value": 0.9039604437011016
+}
